@@ -1,0 +1,19 @@
+name: An example does not work
+description: A program or a setting here fails or gives a wrong result.
+body:
+  - type: input
+    attributes:
+      label: Which file
+      placeholder: catalog.mjs
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: What you ran and what it said
+      description: Leave your key out.
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Node version and system
+      placeholder: Node 22, macOS 27
