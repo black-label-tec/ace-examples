@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "ace": {
+      "type": "http",
+      "url": "https://tryacee.com/mcp",
+      "headers": { "Authorization": "Bearer ace_sk_YOUR_KEY" }
+    }
+  }
+}
