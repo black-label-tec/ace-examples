@@ -1,21 +1,31 @@
 # Ace examples
 
+[**Is that read-only? Play six rounds**](https://black-label-tec.github.io/ace-examples/) · [Explore the source](docs/index.html) · [Discuss a label](https://github.com/black-label-tec/ace-examples/discussions)
+
+Would you let an agent convert Markdown to HTML, save an unsent draft or mark a Slack thread as read under the same rule? Guess how Ace classifies each one, then search all 1,538 actions in the December 11, 2026 snapshot. No sign-in, permissions or live actions. The labels describe the catalog, not what a user has authorized.
+
+[![First question in the read-only challenge: render Markdown as HTML](docs/challenge.png)](https://black-label-tec.github.io/ace-examples/)
+
+## Run the examples
+
 Small programs for the [Ace](https://tryacee.com/) API and MCP server. Copy one and change it. No dependencies, Node 20 or newer.
 
 [Ace](https://tryacee.com/) is an AI assistant for Mac, Windows and iPhone. Apps you connect once (Gmail, Slack, GitHub, Notion, HubSpot, Google Sheets and others) work in Ace, in other AI chats over MCP, and in your own code.
 
 | File | What it does | Needs a key |
 | --- | --- | --- |
-| [`catalog.mjs`](catalog.mjs) | Lists what an app can do, and which of its actions read and which change something. | no |
+| [`catalog.mjs`](catalog.mjs) | Lists what an app can do, and the read classification each action carries. | no |
 | [`find-and-run.mjs`](find-and-run.mjs) | Finds the action for a task in plain words. Runs nothing until you add `--run`. | yes |
 | [`webhook.mjs`](webhook.mjs) | Checks the signature of an event before you trust it. | signing secret |
 | [`mcp/`](mcp) | Settings for Claude Code, Cursor and VS Code. | yes |
 
 ## Try it without an account
 
+The command below queries the current catalog, so the counts may change. Use `node catalog.mjs slack --json` to inspect the actual `reads` flags. The CLI shorthand “changes” means `reads: false`, not proof that the action stores a change.
+
 ```console
 $ node catalog.mjs slack
-Slack: 165 actions, 72 read, 93 change something
+Slack: 167 actions, 73 read, 94 change something
   changes  SLACK_ADD_CALL_PARTICIPANTS
   …
 ```

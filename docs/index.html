@@ -65,7 +65,7 @@ function show(reset=false){
  if(reset)page=0;
  const s=el('find').value.toUpperCase().trim().replace(/[ -]+/g,'_'),a=el('app').value,l=el('label').value;
  const d=data.filter(([k,v])=>k.includes(s)&&(!a||k.startsWith(a+'_'))&&(!l||String(v)===l)),offset=page*20;
- el('found').textContent=d.length?(offset+1)+'–'+Math.min(offset+20,d.length)+' of '+d.length.toLocaleString('en-US')+' actions':'No actions found. Try another term or clear filters.';
+ el('found').textContent=d.length?(offset+1)+'–'+Math.min(offset+20,d.length)+' of '+d.length.toLocaleString('en-US')+(d.length===1?' action':' actions'):'No actions found. Try another term or clear filters.';
  el('list').replaceChildren(...d.slice(offset,offset+20).map(([k,v])=>{const r=node('div','');r.className='row';r.append(node('code',k),node('span',mark(v)));return r}));
  el('prev').disabled=page===0;el('more').disabled=offset+20>=d.length;
 }
