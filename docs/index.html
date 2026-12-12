@@ -20,18 +20,90 @@ details{margin-top:clamp(48px,min(8.3vw,12.5vh),128px);border-top:1.5px solid va
 #found{font:15px var(--mono);margin:1.6em 0 .8em;color:var(--sub)}.row{border-top:1px solid #d5d4ce;padding:.8em 0}.row span{font-weight:600;white-space:nowrap;font-size:.9em}.row code{color:var(--ink)}.nav{justify-content:flex-start;margin:1em 0}.nav button{font:inherit;padding:.4em .8em}button:disabled{opacity:.4;cursor:default}#empty{padding:1em 0} [hidden]{display:none!important}
 @media(max-width:560px){body{padding:0 5.3% 30px}h1{font-size:10.6vw;margin-top:.65em}header{padding-top:16px}#steps{margin-bottom:24px}h2{margin:.34em 0}.line,#service{font-size:.91em}code{font-size:.76em}#options{gap:8px}button{padding:.75em .2em}#next,#again{padding:.7em 1em}summary{font-size:16px}#find{flex-basis:100%}select{max-width:100%}.row{gap:8px}.row span{font-size:.78em}.intro{margin:12px 0 30px}time{font-size:14px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+header .switch{display:flex;gap:4px;align-items:center;margin-left:auto;margin-right:clamp(12px,2.6vw,40px);border:1px solid #a7a79f;border-radius:99px;padding:3px;font:600 clamp(14px,1.18vw,18px)/1.2 system-ui,sans-serif}
+.switch a{display:flex;justify-content:center;align-items:center;min-height:36px;padding:0 1em;border-radius:99px;color:var(--ink)}
+.switch a[aria-current]{background:var(--ink);color:var(--paper)}
+.switch a:hover{text-decoration:none;background:#e6e4db}.switch a[aria-current]:hover{background:var(--ink)}
+body.expert h1{font-size:clamp(42px,min(5.3vw,7.6vh),76px);margin:.32em 0 .15em}
+body.expert main{margin-top:clamp(15px,2vw,26px)}
+body.expert main,body.expert #end,body.expert .intro{font-size:clamp(16px,1.4vw,21px)}
+body.expert #steps{margin:.6em 0 .95em}
+body.expert #steps i{height:4px}
+body.expert #promptHard{font-size:clamp(33px,3.5vw,52px);margin:.12em 0 .32em}
+#hardRule{line-height:1.4;max-width:69em;margin-bottom:0}
+#hardRule strong{color:var(--blue)}
+#hardGrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.choice{position:relative;display:flex;align-items:flex-start;gap:14px;border:1.5px solid #888980;border-radius:8px;padding:.82em .92em;cursor:pointer;min-width:0}
+.choice:hover{background:#f3f1ea;border-color:var(--ink)}
+.choice:has(input:checked){border-color:var(--blue);box-shadow:inset 0 0 0 1px var(--blue);background:#edf1ff}
+.choice input,#none{width:1.15em;height:1.15em;min-height:0;accent-color:var(--blue);margin:0;flex-shrink:0;cursor:pointer}
+.choice input{margin-top:.1em}
+.choice .words{display:flex;flex-direction:column;min-width:0;gap:3px}
+.choice .svc{font:600 .76em/1.4 var(--mono);color:var(--blue)}
+.choice .action{font-size:1em;line-height:1.3;font-weight:580}
+.choice code{font-size:.68em;line-height:1.35;margin-top:.2em}
+.choice.review{cursor:default;padding:.65em .82em}
+.choice.review .svc{color:var(--sub)}
+.choice.review .verdict{font-size:.83em;font-weight:700;color:#17623e}
+.choice.review.missed{background:#fff2e5;border-color:#ae6022}
+.choice.review.missed .verdict{color:#8a370b}
+#hardControls{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:14px}
+#hardControls label{display:flex;align-items:center;gap:.55em;cursor:pointer;min-height:46px;font-weight:550}
+#checkSet,#continueSet,#toHard{font:700 clamp(19px,1.65vw,26px)/1.1 var(--serif)}
+#checkSet:disabled{color:#565b64;background:#e1e1dd;border-color:#c6c7c1;opacity:1}
+#hardNote{margin:.9em 0 .7em;max-width:62em;font-size:.95em}
+#hardNote strong{color:var(--blue)}
+#continueSet,#promptHard,#result{scroll-margin-block:20px}
+#toHard{display:inline-block;color:white;text-decoration:none;border-radius:8px;padding:.63em 1em;margin-right:.5em;vertical-align:middle}
+#again{vertical-align:middle}
+#reviewList{border-top:1px solid var(--rule);margin:1em 0 .9em;font-size:clamp(15px,1.25vw,18px)}
+#reviewList summary{font:600 1em/1.4 system-ui,sans-serif;color:var(--blue);justify-content:start;gap:10px}
+#reviewList summary:after{content:'+'}#reviewList[open] summary:after{content:'−'}
+#reviewBody h3{font-size:1.4em;margin:.8em 0 .35em}
+#reviewBody p{margin:0 0 .4em}#reviewBody code{font-size:.83em}
+#noExec{font-size:clamp(14px,1.1vw,17px);color:var(--sub);margin:1.3em 0}
+body.expert #end h2{font-size:clamp(32px,4vw,54px)}
+body.expert #end{margin-top:0}
+@media(max-width:740px){
+ #hardGrid{grid-template-columns:1fr;gap:8px}
+ .choice{padding:10px 12px;gap:10px}.choice .words{gap:2px}
+ .choice .svc{font-size:12px}.choice .action{font-size:16px}
+ body.expert h1{font-size:clamp(32px,9.35vw,49px);margin:.45em 0 .26em}
+ body.expert main{margin-top:16px}body.expert #steps{margin-bottom:14px}
+ body.expert #promptHard{font-size:30px}
+ .choice input,#none{width:20px;height:20px}#hardControls{gap:6px;margin-top:10px}
+ #hardControls label{font-size:15px}#checkSet,#continueSet{padding:.6em .72em}
+ #noExec{margin-top:12px}#toHard,#again{font-size:18px}
+}
+@media(max-width:640px){
+ header{flex-wrap:wrap;row-gap:10px}header .switch{order:3;width:100%;margin:0;font-size:14px}
+ .switch a{flex:1;min-height:34px}#hardRule{font-size:15px}
+}
+@media(max-width:360px){#hardControls{flex-wrap:wrap}#toHard,#again{margin:.25em .25em .25em 0}}
+
 </style></head><body>
-<header><strong>Black Label</strong><a href="https://github.com/black-label-tec" target="_blank" rel="noopener">GitHub</a></header>
-<h1>Is that <em>read-only</em>?</h1><p class="intro">Guess how Ace labels six real actions from GitHub, Slack and Gmail.<br>Nothing runs when you answer.</p>
+<header><strong>Black Label</strong><nav class="switch" aria-label="Difficulty"><a id="goWarm" href="#warmup">Warm-up</a><a id="goHard" href="#expert">Expert</a></nav><a href="https://github.com/black-label-tec" target="_blank" rel="noopener">GitHub</a></header>
+<h1>Is that <em>read-only</em>?</h1><p id="warmRule" class="intro">Guess how Ace labels six real actions from GitHub, Slack and Gmail.<br>Nothing runs when you answer.</p>
+<p id="hardRule" class="intro" hidden>Select <strong>every action Ace marks read-only.</strong> There may be zero to four. Only an exact match earns a point.</p>
 <noscript>This offline quiz needs JavaScript enabled. No account is required.</noscript>
 <main><div class="line"><b id="step"></b><span id="score"></span></div><div id="steps" aria-hidden="true"></div>
 <section id="round"><div id="service"></div><h2 id="prompt" tabindex="-1"></h2><code id="key"></code>
 <div id="options"><button class="main" id="yes">Read-only</button><button id="no">Not read-only</button></div>
 <div id="feedback" role="status"></div><button class="main" hidden id="next">Next action</button></section>
+<section id="hard" hidden>
+ <h2 id="promptHard" tabindex="-1"></h2>
+ <div id="hardGrid" role="group" aria-labelledby="promptHard" aria-describedby="hardRule"></div>
+ <div id="hardControls"><label><input id="none" type="checkbox">None of these</label><button type="button" id="checkSet" class="main" disabled>Check answer</button></div>
+ <div id="hardNote" role="status" aria-live="polite"></div>
+ <button id="continueSet" class="main" hidden>Next case</button>
+ <p id="noExec">Dec 11, 2026 catalog · No actions run. The labels describe Ace’s metadata, not your permissions.</p>
+</section>
+
 <section id="end" hidden><h2 id="result" tabindex="-1"></h2>
+<p id="breakdown" hidden></p><details id="reviewList" hidden><summary id="reviewTitle"></summary><div id="reviewBody"></div></details>
 <p>Which label would you change? <a href="https://github.com/black-label-tec/ace-examples/discussions/categories/ideas" target="_blank" rel="noopener">Make your case on GitHub</a> with one action ID, the label you’d give it and what a user would notice. Leave out private data.</p>
 <p><a href="https://github.com/black-label-tec/ace-examples" target="_blank" rel="noopener">Reproduce the counts on GitHub</a> · <a href="https://github.com/black-label-tec" target="_blank" rel="noopener">Follow Black Label</a></p>
-<button id="again">Play again</button></section></main>
+<a href="#expert" class="main" id="toHard">Play Expert</a><button id="again">Play again</button></section></main>
 <details id="explore"><summary><span>Explore 1,538 actions<svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m4 7 6 6 6-6" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><time datetime="2026-12-11">Dec 11, 2026</time></summary>
 <div class="notes"><p><strong>794 marked read-only. 744 not marked read-only.</strong> These are the <code style="display:inline">reads</code> labels in a snapshot of Ace’s public catalog. They are not a test of side effects, a list of permissions you granted or advice on what to authorize.</p>
 <p>Reproduce it with <a href="https://github.com/black-label-tec/ace-examples/blob/main/catalog.mjs" target="_blank" rel="noopener">catalog.mjs</a>. Run <code style="display:inline">node catalog.mjs github --json</code> and repeat with <code style="display:inline">slack</code> and <code style="display:inline">gmail</code>. Counts may change. This file works offline and sends no answers.</p></div>
@@ -59,8 +131,132 @@ function pick(v){
  el('feedback').replaceChildren(line);el('next').hidden=false;el('next').textContent=at===questions.length-1?'See score':'Next action';el('next').focus({preventScroll:true})
 }
 el('yes').onclick=()=>pick(true);el('no').onclick=()=>pick(false);
-el('next').onclick=()=>{if(!locked)return;if(at+1<questions.length){at++;render()}else{el('round').hidden=true;el('end').hidden=false;el('result').textContent=score+' out of '+questions.length+' labels matched.';el('result').focus({preventScroll:true})}};
-el('again').onclick=()=>{at=0;score=0;el('explore').open=false;render()};
+el('next').onclick=()=>{if(!locked||inExpert()||warmFinished)return;if(at+1<questions.length){at++;render()}else{warmFinished=true;el('round').hidden=true;el('end').hidden=false;el('result').textContent=score+' out of '+questions.length+' labels matched.';focusAt('result')}};
+const cases=[["Prepare a release","Both generators return useful material, but their flags differ. Ace marks the inventory job as a read and release notes as not read-only. The flag alone doesn’t prove a file was saved.",[["GITHUB_GENERATE_RELEASE_NOTES","Generate release notes"],["GITHUB_DEPENDENCY_GRAPH_GENERATE_SBOM_REPORT","Generate a dependency inventory (SBOM)"],["GITHUB_COMPARE_TWO_COMMITS","Compare two commits"],["GITHUB_RENDER_MARKDOWN_RAW","Convert raw Markdown to HTML"]]],["Catch up on notifications","Looking at unread messages or a subscription leaves their state alone. Clearing the unread marker or removing an inbox label changes what you’ll see next time.",[["SLACK_LIST_UNREAD_CHANNEL_MESSAGES","Show the unread messages in a channel"],["GITHUB_MARK_REPOSITORY_NOTIFICATIONS_AS_READ","Clear a repo’s unread notifications"],["GITHUB_GET_A_THREAD_SUBSCRIPTION_FOR_THE_AUTHENTICATED_USER","Check whether you’re watching a thread"],["GMAIL_MODIFY_THREAD_LABELS","Take a thread out of the inbox"]]],["Migrate a mailbox","Only retrieving the thread is marked read-only. Import and insert both add mail. Stopping a watch changes future notifications even though the messages stay put.",[["GMAIL_IMPORT_MESSAGE","Import a message with delivery scanning"],["GMAIL_FETCH_MESSAGE_BY_THREAD_ID","Load all messages in a thread"],["GMAIL_INSERT_MESSAGE","Insert a message without delivering it"],["GMAIL_STOP_WATCH","Stop receiving mailbox change events"]]],["Keep a reply private","An audience of one is still an audience. A preview, a future delivery and an unsent draft can also change state. None of these four is marked read-only.",[["SLACK_SEND_EPHEMERAL_MESSAGE","Show a message only to one person"],["SLACK_CUSTOMIZE_URL_UNFURL","Customize a link preview"],["SLACK_SCHEDULE_MESSAGE","Queue a reply for tomorrow"],["GMAIL_UPDATE_DRAFT","Replace the text in an unsent draft"]]],["Diagnose a failed build","The logs and the existing delivery are records. A test event can reach a receiver, and asking for another check starts work. A test is not necessarily a dry run.",[["GITHUB_DOWNLOAD_WORKFLOW_RUN_LOGS","Download the run’s logs as a ZIP"],["GITHUB_REREQUEST_A_CHECK_RUN","Ask for the same check again"],["GITHUB_TEST_REPOSITORY_WEBHOOK","Test the webhook with a simulated push"],["GITHUB_GET_REPOSITORY_WEBHOOK_DELIVERY","Inspect a previous webhook delivery"]]],["Review a pull request","Finding out who was asked is different from asking someone. Checking the merge and reading review comments also leave the review alone.",[["GITHUB_CHECK_IF_PULL_REQUEST_HAS_BEEN_MERGED","Check whether the change was merged"],["GITHUB_REQUEST_REVIEWERS","Add a teammate to the review queue"],["GITHUB_LIST_REVIEW_COMMENTS_ON_A_PULL_REQUEST","Collect all inline review comments"],["GITHUB_LIST_REQUESTED_REVIEWERS_FOR_A_PULL_REQUEST","Find the teammates asked to review"]]],["Hand off a workspace","An export request starts work, while an export status check looks it up. Sharing an existing file changes its audience; listing the files does not.",[["GITHUB_EXPORT_A_CODESPACE_FOR_THE_AUTHENTICATED_USER","Start a codespace export"],["SLACK_SHARE_REMOTE_FILE","Make an existing remote file visible in a channel"],["SLACK_LIST_REMOTE_FILES","Find the team’s registered remote files"],["GITHUB_GET_DETAILS_ABOUT_A_CODESPACE_EXPORT","Check the progress of an existing export"]]],["Audit the handoff","All four are marked read-only, including the attachment download. Read-only does not mean public or harmless: these results can contain private information.",[["GMAIL_GET_AUTO_FORWARDING","Check where incoming mail is forwarded"],["SLACK_READ_AUDIT_LOGS","Pull the workspace audit log"],["GMAIL_GET_ATTACHMENT","Download the original attachment"],["SLACK_LOOKUP_CANVAS_SECTIONS","Resolve canvas section IDs for a future edit"]]]];
+const expert={index:0,history:[],options:[],selected:new Set(),none:false,checked:false,finished:false};
+const inExpert=()=>location.hash==='#expert';
+const serviceFor=id=>names[id.split('_')[0]];
+function shuffle(options){
+ const order=options.slice();
+ for(let i=order.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[order[i],order[j]]=[order[j],order[i]]}
+ if(order.every((v,i)=>v===options[i]))order.push(order.shift());
+ return order
+}
+function focusAt(id){
+ const target=el(id);target.focus({preventScroll:true});
+ target.scrollIntoView?.({block:'nearest',behavior:'instant'})
+}
+function updateCounter(){
+ const perfect=expert.history.filter(r=>r.perfect).length;
+ el('score').textContent=perfect+' perfect';
+ el('step').textContent='Case '+digits(expert.index+1)+' / '+digits(cases.length);
+ el('steps').replaceChildren(...cases.map((_,i)=>{const bar=node('i','');if(i<=expert.index)bar.className='on';return bar}));
+ return perfect
+}
+function answerReady(){
+ el('none').checked=expert.none;
+ el('checkSet').disabled=expert.checked||(!expert.none&&!expert.selected.size)
+}
+function card(id,label){
+ const row=node(expert.checked?'div':'label','');row.className='choice';
+ const words=node('span','');words.className='words';
+ const svc=node('span',serviceFor(id));svc.className='svc';
+ const name=node('span',label);name.className='action';words.append(svc,name);
+ if(expert.checked){
+  const read=answers.get(id),hit=expert.selected.has(id)===read;
+  row.classList.add('review');if(!hit)row.classList.add('missed');
+  const detail=node('span',(hit?'Correct':read?'Missed':'Extra pick')+' · '+mark(read));detail.className='verdict';
+  words.append(detail,node('code',id))
+ }else{
+  const input=document.createElement('input');input.type='checkbox';input.value=id;input.checked=expert.selected.has(id);
+  input.setAttribute('aria-label',serviceFor(id)+': '+label);
+  input.onchange=()=>{
+   if(expert.checked)return;
+   if(input.checked){expert.selected.add(id);expert.none=false}else expert.selected.delete(id);
+   answerReady()
+  };
+  row.append(input)
+ }
+ row.append(words);return row
+}
+function drawChoices(){
+ el('hardGrid').replaceChildren(...expert.options.map(([id,label])=>card(id,label)));
+ el('hardControls').hidden=expert.checked;el('continueSet').hidden=!expert.checked;answerReady()
+}
+function drawCase(focus=false){
+ const [title,detail,opts]=cases[expert.index];
+ if(!expert.options.length)expert.options=expert.shuffle?shuffle(opts):opts.slice();
+ updateCounter();el('promptHard').textContent=title;el('hardNote').replaceChildren();drawChoices();
+ if(expert.checked){
+  const {perfect,hits}=expert.history[expert.index];
+  const note=node('strong',perfect?'Exact match. ':hits+' of 4 right. No point. ');
+  el('hardNote').append(note,document.createTextNode(detail));
+  el('continueSet').textContent=expert.index===cases.length-1?'See expert score':'Next case'
+ }
+ if(focus)focusAt('promptHard')
+}
+el('none').onchange=()=>{
+ if(expert.checked)return;
+ expert.none=el('none').checked;
+ if(expert.none){expert.selected.clear();for(const box of el('hardGrid').querySelectorAll('input'))box.checked=false}
+ answerReady()
+};
+el('checkSet').onclick=()=>{
+ if(!inExpert()||expert.checked||expert.finished||(!expert.none&&!expert.selected.size))return;
+ const mistakes=expert.options.filter(([id])=>expert.selected.has(id)!==answers.get(id));
+ expert.history.push({perfect:mistakes.length===0,hits:4-mistakes.length,mistakes});
+ expert.checked=true;drawCase();focusAt('continueSet')
+};
+function drawFinal(){
+ const perfect=updateCounter(),total=expert.history.reduce((n,r)=>n+r.hits,0);
+ el('result').textContent=perfect+' of '+cases.length+' cases solved.';
+ el('breakdown').textContent=total+' of '+(cases.length*4)+' actions classified correctly. '+(perfect===cases.length?'Every selection matched.':'Only exact sets earn a point.');
+ el('breakdown').hidden=false;
+ const list=el('reviewList'),body=el('reviewBody');list.open=false;body.replaceChildren();
+ list.hidden=total===cases.length*4;
+ el('reviewTitle').textContent='Review mistakes ('+(cases.length*4-total)+')';
+ expert.history.forEach((r,i)=>{
+  if(!r.mistakes.length)return;
+  body.append(node('h3',cases[i][0]));
+  for(const [id,label] of r.mistakes){
+   const p=node('p','');p.append(node('strong',answers.get(id)?'Missed: ':'Extra pick: '),document.createTextNode(label+' · '+mark(answers.get(id))),node('code',id));body.append(p)
+  }
+ });
+ el('again').textContent='Play again · shuffle';el('hard').hidden=true;el('end').hidden=false;el('explore').hidden=false;el('hardRule').hidden=true
+}
+el('continueSet').onclick=()=>{
+ if(!inExpert()||!expert.checked||expert.finished)return;
+ if(expert.index===cases.length-1){expert.finished=true;drawFinal();focusAt('result');return}
+ expert.index++;expert.options=[];expert.selected.clear();expert.none=false;expert.checked=false;drawCase(true)
+};
+let warmFinished=false;
+function changeMode(focus=true){
+ const hard=inExpert();document.body.classList.toggle('expert',hard);
+ for(const [id,current] of [['goWarm',!hard],['goHard',hard]]){
+  if(current)el(id).setAttribute('aria-current','page');else el(id).removeAttribute('aria-current')
+ }
+ el('warmRule').hidden=hard;el('hardRule').hidden=!hard||expert.finished;
+ el('round').hidden=hard||warmFinished;el('hard').hidden=!hard||expert.finished;
+ el('end').hidden=hard?!expert.finished:!warmFinished;
+ el('toHard').hidden=hard;
+ el('reviewList').hidden=true;el('breakdown').hidden=true;
+ el('explore').open=false;el('explore').hidden=hard&&!expert.finished;
+ if(hard){
+  if(expert.finished)drawFinal();else drawCase()
+ }else{
+  el('again').textContent='Play again';el('step').textContent=digits(at+1)+' / '+digits(questions.length);
+  el('steps').replaceChildren(...questions.map((_,i)=>{const bar=node('i','');if(i<=at)bar.className='on';return bar}));
+  el('score').textContent=score+' correct';if(warmFinished)el('result').textContent=score+' out of '+questions.length+' labels matched.'
+ }
+ if(focus){focusAt(hard?(expert.finished?'result':'promptHard'):(warmFinished?'result':'prompt'));window.scrollTo?.(0,0)}
+}
+el('again').onclick=()=>{
+ if(inExpert()){
+  Object.assign(expert,{index:0,history:[],options:[],selected:new Set(),none:false,checked:false,finished:false,shuffle:true});changeMode()
+ }else{warmFinished=false;at=0;score=0;el('explore').open=false;render();focusAt('prompt')}
+};
+window.addEventListener('hashchange',()=>changeMode());
+
 function show(reset=false){
  if(reset)page=0;
  const s=el('find').value.toUpperCase().trim().replace(/[ -]+/g,'_'),a=el('app').value,l=el('label').value;
@@ -72,5 +268,5 @@ function show(reset=false){
 for(const id of ['find','app','label'])el(id).addEventListener('input',()=>show(true));
 el('clear').onclick=()=>{for(const id of ['find','app','label'])el(id).value='';show(true);el('find').focus()};
 function move(n){page+=n;show();el('found').focus();el('found').scrollIntoView?.({block:'start'})}
-el('prev').onclick=()=>move(-1);el('more').onclick=()=>move(1);render(false);show(true);
+el('prev').onclick=()=>move(-1);el('more').onclick=()=>move(1);render(false);show(true);changeMode(false);
 </script></body></html>

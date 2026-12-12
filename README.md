@@ -1,10 +1,12 @@
 # Ace examples
 
-[**Is that read-only? Play six rounds**](https://black-label-tec.github.io/ace-examples/) · [Explore the source](docs/index.html) · [Discuss a label](https://github.com/black-label-tec/ace-examples/discussions)
+[**Play Expert: 8 cases**](https://black-label-tec.github.io/ace-examples/#expert) · [Is that read-only? Play six rounds](https://black-label-tec.github.io/ace-examples/) · [Explore the source](docs/index.html) · [Discuss a label](https://github.com/black-label-tec/ace-examples/discussions)
 
-Would you let an agent convert Markdown to HTML, save an unsent draft or mark a Slack thread as read under the same rule? Guess how Ace classifies each one, then search all 1,538 actions in the December 11, 2026 snapshot. No sign-in, permissions or live actions. The labels describe the catalog, not what a user has authorized.
+Can you tell which tools Ace marks read-only? In Expert mode, pick the exact set in each case. Any number of the four actions can qualify, including none. One extra pick or one omission costs the point. Review missed calls and shuffle the choices on replay.
 
-[![First question in the read-only challenge: render Markdown as HTML](docs/challenge.png)](https://black-label-tec.github.io/ace-examples/)
+The six-round warm-up and Expert mode use a December 11, 2026 snapshot of 1,538 GitHub, Slack and Gmail actions. Nothing runs when you answer. The labels describe catalog metadata, not permissions or proof of side effects.
+
+[![Expert case: Which release preparation actions does Ace mark read-only?](docs/challenge.png)](https://black-label-tec.github.io/ace-examples/#expert)
 
 ## Run the examples
 
