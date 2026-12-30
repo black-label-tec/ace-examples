@@ -55,6 +55,10 @@ Sign the **bytes you received**, not the JSON you parsed and printed again. `web
 
 [OpenAPI](https://tryacee.com/openapi.json) · [Developer page, SDKs and keys](https://tryacee.com/developers) · [Integrations](https://tryacee.com/integrations)
 
+## Related Black Label developer tools
+
+For software engineering and authorized security research, see [Utah](https://aithatsee.com/) and its [API and MCP developer documentation](https://aithatsee.com/utah/developers). The separate [Utah examples repository](https://github.com/black-label-tec/utah-examples) contains runnable client examples.
+
 ## Tests
 
 `npm test` runs offline. `npm run test:live` also asks the public endpoints; it runs here every Monday, so an example that stops working is noticed.
