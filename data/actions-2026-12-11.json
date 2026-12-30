@@ -1,0 +1,7722 @@
+{
+  "dataset": "ace-agent-action-read-safety-2026-12-11",
+  "license": "CC-BY-4.0",
+  "snapshot_date": "2026-12-11",
+  "source": "https://tryacee.com/api/v1/catalog/{app}/tools",
+  "interactive_benchmark": "https://black-label-tec.github.io/ace-examples/",
+  "caveat": "The reads boolean reflects catalog metadata, not runtime permissions, OAuth scopes, or proof of side-effect absence.",
+  "summary": {
+    "total_actions": 1538,
+    "reads_true": 794,
+    "reads_false": 744,
+    "by_app": {
+      "GITHUB": {
+        "total": 1310,
+        "reads_true": 693,
+        "reads_false": 617
+      },
+      "GMAIL": {
+        "total": 61,
+        "reads_true": 28,
+        "reads_false": 33
+      },
+      "SLACK": {
+        "total": 167,
+        "reads_true": 73,
+        "reads_false": 94
+      }
+    }
+  },
+  "actions": [
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ABORT_REPOSITORY_MIGRATION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACCEPT_REPOSITORY_INVITATION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_ADD_SELF_HOSTED_RUNNER_TO_GROUP_FOR_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_CREATE_HOSTED_RUNNER_FOR_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_CREATE_ORG_ACTIONS_POLICY",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_CREATE_REPO_ACTIONS_POLICY",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_CREATE_SELF_HOSTED_RUNNER_GROUP_FOR_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_DELETE_CUSTOM_IMAGE_FROM_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_DELETE_CUSTOM_IMAGE_VERSION_FROM_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_DELETE_HOSTED_RUNNER_FOR_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_DELETE_ORG_ACTIONS_POLICY",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_DELETE_REPO_ACTIONS_POLICY",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_DELETE_SELF_HOSTED_RUNNER_GROUP_FROM_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_DISABLE_SEL_REPO_SELFHOSTED_RUNNERS_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_DOWNLOAD_STEP_LOGS_FOR_WORKFLOW_RUN_JOB",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_DOWNLOAD_WORKFLOW_RUN_ATTEMPT_LOGS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_ENABLE_SEL_REPO_SELFHOSTED_RUNNERS_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_GET_ACTIONS_CACHE_RETENTION_LIMIT_FOR_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_GET_ACTIONS_CACHE_RETENTION_LIMIT_FOR_REPO",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_GET_ACTIONS_CACHE_STORAGE_LIMIT_FOR_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_GET_ACTIONS_CACHE_STORAGE_LIMIT_FOR_REPO",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_GET_ARTIFACT_AND_LOG_RETENTION_CONFIG_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_GET_ARTIFACT_AND_LOG_RETENTION_CONFIG_REPO",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_GET_CONCURRENCY_GROUP_FOR_REPOSITORY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_GET_CUSTOM_IMAGE_FOR_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_GET_CUSTOM_IMAGE_VERSION_FOR_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_GET_FORK_PR_CONTRIB_APPROVE_PERMS_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_GET_FORK_PR_CONTRIB_APPROVE_PERMS_REPO",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_GET_HOSTED_RUNNERS_LIMITS_FOR_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_GET_HOSTED_RUNNERS_MACHINE_SPECS_FOR_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_GET_HOSTED_RUNNERS_PARTNER_IMAGES_FOR_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_GET_HOSTED_RUNNERS_PLATFORMS_FOR_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_GET_HOSTED_RUNNER_FOR_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_GET_ORG_ACTIONS_POLICIES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_GET_ORG_ACTIONS_POLICY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_GET_PRIVATE_REPO_FORK_PR_FLOWS_CONFIG_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_GET_PRIVATE_REPO_FORK_PR_FLOWS_CONFIG_REPO",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_GET_REPO_ACTIONS_POLICIES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_GET_REPO_ACTIONS_POLICY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_GET_RUNNER_VERSION_DEPRECATION_FOR_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_GET_RUNNER_VERSION_DEPRECATION_FOR_REPO",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_GET_SELFHOSTED_RUNNERS_PERMS_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_GET_SELF_HOSTED_RUNNER_GROUP_FOR_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_LIST_CONCURRENCY_GROUPS_FOR_REPOSITORY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_LIST_CONCURRENCY_GROUPS_FOR_WORKFLOW_RUN",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_LIST_CUSTOM_IMAGES_FOR_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_LIST_CUSTOM_IMAGE_VERSIONS_FOR_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_LIST_GITHUB_HOSTED_RUNNERS_IN_GROUP_FOR_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_LIST_HOSTED_RUNNERS_FOR_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_LIST_SELF_HOSTED_RUNNERS_IN_GROUP_FOR_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_LIST_SELF_HOSTED_RUNNER_GROUPS_FOR_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_LIST_SEL_REPOS_SELFHOSTED_RUNNERS_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_REMOVE_SELF_HOSTED_RUNNER_FROM_GROUP_FOR_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_SET_ACTIONS_CACHE_RETENTION_LIMIT_FOR_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_SET_ACTIONS_CACHE_RETENTION_LIMIT_FOR_REPO",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_SET_ACTIONS_CACHE_STORAGE_LIMIT_FOR_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_SET_ACTIONS_CACHE_STORAGE_LIMIT_FOR_REPO",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_SET_ARTIFACT_AND_LOG_RETENTION_CONFIG_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_SET_ARTIFACT_AND_LOG_RETENTION_CONFIG_REPO",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_SET_FORK_PR_CONTRIB_APPROVE_PERMS_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_SET_FORK_PR_CONTRIB_APPROVE_PERMS_REPO",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_SET_PRIVATE_REPO_FORK_PR_FLOWS_CONFIG_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_SET_PRIVATE_REPO_FORK_PR_FLOWS_CONFIG_REPO",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_SET_SELFHOSTED_RUNNERS_PERMS_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_SET_SELF_HOSTED_RUNNERS_IN_GROUP_FOR_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_SET_SEL_REPOS_SELFHOSTED_RUNNERS_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_UPDATE_HOSTED_RUNNER_FOR_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_UPDATE_ORG_ACTIONS_POLICY",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_UPDATE_REPO_ACTIONS_POLICY",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIONS_UPDATE_SELF_HOSTED_RUNNER_GROUP_FOR_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ACTIVITY_GET_STARGAZER_COUNT_FOR_REPO",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ADD_APP_ACCESS_RESTRICTIONS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ADD_ASSIGNEES_TO_AN_ISSUE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ADD_A_REPOSITORY_COLLABORATOR",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ADD_EMAIL_ADDRESS_FOR_AUTHENTICATED_USER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ADD_FIELD_TO_USER_PROJECT",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ADD_ITEM_TO_USER_PROJECT",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ADD_LABELS_TO_AN_ISSUE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ADD_ORG_RUNNER_LABELS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ADD_OR_UPDATE_TEAM_MEMBERSHIP_FOR_USER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ADD_OR_UPDATE_TEAM_PROJECT_PERMISSIONS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ADD_OR_UPDATE_TEAM_REPOSITORY_PERMISSIONS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ADD_REPOSITORY_TO_APP_INSTALLATION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ADD_REPO_ACCESS_TO_SELFHOSTED_RUNNER_GROUP_IN_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ADD_REPO_TO_ORG_SECRET_WITH_SELECTED_ACCESS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ADD_REPO_TO_ORG_SECRET_WITH_SELECTED_VISIBILITY",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ADD_RUNNER_LABELS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ADD_SELECTED_REPOSITORY_TO_ORGANIZATION_SECRET",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ADD_SELECTED_REPOSITORY_TO_ORGANIZATION_VARIABLE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ADD_SELECTED_REPOSITORY_TO_USER_SECRET",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ADD_SOCIAL_ACCOUNTS_FOR_AUTHENTICATED_USER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ADD_STATUS_CHECK_CONTEXTS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ADD_SUB_ISSUE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ADD_TEAM_ACCESS_RESTRICTIONS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ADD_USERS_TO_CODESPACES_ACCESS_FOR_ORGANIZATION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ADD_USER_ACCESS_RESTRICTIONS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_AGENTS_ADD_SELECTED_REPO_TO_ORG_VARIABLE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_AGENTS_CREATE_ORG_VARIABLE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_AGENTS_CREATE_REPO_VARIABLE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_AGENTS_DELETE_ORG_VARIABLE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_AGENTS_DELETE_REPO_VARIABLE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_AGENTS_GET_ORG_PUBLIC_KEY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_AGENTS_GET_ORG_SECRET",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_AGENTS_GET_ORG_VARIABLE",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_AGENTS_GET_REPO_PUBLIC_KEY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_AGENTS_GET_REPO_SECRET",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_AGENTS_GET_REPO_VARIABLE",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_AGENTS_LIST_ORG_SECRETS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_AGENTS_LIST_ORG_VARIABLES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_AGENTS_LIST_REPO_ORGANIZATION_SECRETS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_AGENTS_LIST_REPO_ORGANIZATION_VARIABLES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_AGENTS_LIST_REPO_SECRETS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_AGENTS_LIST_REPO_VARIABLES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_AGENTS_LIST_SELECTED_REPOS_FOR_ORG_SECRET",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_AGENTS_LIST_SELECTED_REPOS_FOR_ORG_VARIABLE",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_AGENTS_REMOVE_SELECTED_REPO_FROM_ORG_VARIABLE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_AGENTS_SET_SELECTED_REPOS_FOR_ORG_VARIABLE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_AGENTS_UPDATE_ORG_VARIABLE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_AGENTS_UPDATE_REPO_VARIABLE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_AGENT_AUTOMATIONS_CREATE_REPO_AUTOMATION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_AGENT_AUTOMATIONS_CREATE_REPO_AUTOMATION_TASK",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_AGENT_AUTOMATIONS_DELETE_REPO_AUTOMATION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_AGENT_AUTOMATIONS_EDIT_REPO_AUTOMATION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_AGENT_AUTOMATIONS_GET_AUTOMATION_REVISION",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_AGENT_AUTOMATIONS_GET_REPO_AUTOMATION",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_AGENT_AUTOMATIONS_LIST_AUTOMATIONS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_AGENT_AUTOMATIONS_LIST_AUTOMATION_REVISIONS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_AGENT_AUTOMATIONS_LIST_REPO_AUTOMATIONS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_AGENT_AUTOMATIONS_LIST_REPO_AUTOMATION_TASKS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_AGENT_AUTOS_LIST_AVAIL_REPO_AUTO_TOOLS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_AGENT_AUTOS_LIST_AVAIL_REPO_AUTO_TRIGGERS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_AGENT_MERGE_DELETE_AGENT_MERGE_ENROLLMENT",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_AGENT_MERGE_GET_AGENT_MERGE_ENROLLMENT",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_AGENT_MERGE_PUT_AGENT_MERGE_ENROLLMENT",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_AGENT_TASKS_CREATE_TASK_IN_REPO",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_AGENT_TASKS_GET_TASK_BY_ID",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_AGENT_TASKS_GET_TASK_BY_REPO_AND_ID",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_AGENT_TASKS_LIST_TASKS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_AGENT_TASKS_LIST_TASKS_FOR_REPO",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_API_INSIGHTS_GET_ROUTE_STATS_BY_ACTOR",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_API_INSIGHTS_GET_SUBJECT_STATS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_API_INSIGHTS_GET_SUMMARY_STATS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_API_INSIGHTS_GET_SUMMARY_STATS_BY_ACTOR",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_API_INSIGHTS_GET_SUMMARY_STATS_BY_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_API_INSIGHTS_GET_TIME_STATS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_API_INSIGHTS_GET_TIME_STATS_BY_ACTOR",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_API_INSIGHTS_GET_TIME_STATS_BY_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_API_INSIGHTS_GET_USER_STATS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_API_ROOT",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_APPROVE_WORKFLOW_RUN_FOR_FORK_PULL_REQUEST",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ASSIGN_ORGANIZATION_ROLE_TO_TEAM",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ASSIGN_ORGANIZATION_ROLE_TO_USER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_BILLING_CREATE_ORGANIZATION_BUDGET",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_BILLING_DELETE_BUDGET_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_BILLING_GET_AI_CREDIT_USAGE_REPORT_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_BILLING_GET_AI_CREDIT_USAGE_REPORT_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_BILLING_GET_ALL_BUDGETS_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_BILLING_GET_BUDGET_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_BILLING_GET_PREMIUM_REQUEST_USAGE_REPORT_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_BILLING_GET_USAGE_REPORT_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_BILLING_GET_USAGE_SUMMARY_REPORT_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_BILLING_UPDATE_BUDGET_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_BLOCK_USER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_BLOCK_USER_FROM_ORGANIZATION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CAMPAIGNS_CREATE_CAMPAIGN",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CAMPAIGNS_DELETE_CAMPAIGN",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CAMPAIGNS_GET_CAMPAIGN_SUMMARY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CAMPAIGNS_LIST_ORG_CAMPAIGNS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CAMPAIGNS_UPDATE_CAMPAIGN",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CANCEL_GITHUB_PAGES_DEPLOYMENT",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CANCEL_SPONSORSHIP",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CANCEL_WORKFLOW_RUN",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CHECK_FOLLOWING",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CHECK_IF_GIST_IS_STARRED",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CHECK_IF_PULL_REQUEST_HAS_BEEN_MERGED",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CHECK_IF_PULL_REQUEST_MERGED",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CHECK_IF_USER_CAN_BE_ASSIGNED",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CHECK_IF_USER_CAN_BE_ASSIGNED_TO_ISSUE",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CHECK_IF_USER_FOLLOWS_ANOTHER_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CHECK_IF_USER_IS_BLOCKED_BY_AUTHENTICATED_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CHECK_IF_USER_IS_BLOCKED_BY_ORGANIZATION",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CHECK_IF_USER_IS_REPOSITORY_COLLABORATOR",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CHECK_ORGANIZATION_MEMBERSHIP_FOR_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CHECK_PERSON_FOLLOWED_BY_AUTH_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CHECK_PRIVATE_VULNERABILITY_REPORTING_STATUS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CHECK_PUBLIC_ORGANIZATION_MEMBERSHIP_FOR_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CHECK_REPOSITORY_STARRED",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CHECK_TEAM_PERMISSIONS_FOR_A_PROJECT",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CHECK_TEAM_PERMISSIONS_FOR_A_REPOSITORY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CHECK_TOKEN",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CLEAR_PROJECT_V2_ITEM_FIELD_VALUE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CLEAR_REPOSITORY_CACHE_BY_KEY",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CLEAR_SELF_HOSTED_RUNNER_ORG_LABELS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CLOSE_ISSUE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CLOSE_PULL_REQUEST",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CODE_QUALITY_GET_FINDING",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CODE_QUALITY_GET_SETUP",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CODE_QUALITY_LIST_FINDINGS_FOR_REPO",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CODE_QUALITY_UPDATE_SETUP",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CODE_SCANNING_COMMIT_AUTOFIX",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CODE_SCANNING_CREATE_AUTOFIX",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CODE_SCANNING_CREATE_VARIANT_ANALYSIS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CODE_SCANNING_DELETE_CODEQL_DATABASE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CODE_SCANNING_GET_AI_SCAN_ENABLEMENT",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CODE_SCANNING_GET_AI_SCAN_ENABLEMENT_FOR_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CODE_SCANNING_GET_AUTOFIX",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CODE_SCANNING_GET_VARIANT_ANALYSIS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CODE_SCANNING_GET_VARIANT_ANALYSIS_REPO_TASK",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CODE_SCANNING_UPDATE_AI_SCAN_ENABLEMENT",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CODE_SCANNING_UPDATE_AI_SCAN_ENABLEMENT_FOR_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CODE_SECURITY_ATTACH_CONFIGURATION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CODE_SECURITY_CREATE_CONFIGURATION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CODE_SECURITY_DELETE_CONFIGURATION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CODE_SECURITY_DETACH_CONFIGURATION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CODE_SECURITY_GET_CONFIGURATION",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CODE_SECURITY_GET_CONFIGURATIONS_FOR_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CODE_SECURITY_GET_CONFIGURATION_FOR_REPOSITORY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CODE_SECURITY_GET_DEFAULT_CONFIGURATIONS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CODE_SECURITY_GET_REPOSITORIES_FOR_CONFIGURATION",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CODE_SECURITY_SET_CONFIGURATION_AS_DEFAULT",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CODE_SECURITY_UPDATE_CONFIGURATION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COMMIT_MULTIPLE_FILES",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COMPARE_TWO_COMMITS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CONFIGURE_JIT_RUNNER_FOR_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CONFIGURE_OIDC_SUBJECT_CLAIM_TEMPLATE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CONVERT_ORG_MEMBER_TO_OUTSIDE_COLLABORATOR",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CONVERT_PULL_REQUEST_TO_DRAFT",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_ADD_COPILOT_SEATS_FOR_TEAMS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_ADD_COPILOT_SEATS_FOR_USERS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_CANCEL_COPILOT_SEAT_ASSIGNMENT_FOR_TEAMS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_CANCEL_COPILOT_SEAT_ASSIGNMENT_FOR_USERS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_CONTENT_EXCLUSION_FOR_ORGANIZATION",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_DELETE_COPILOT_TEAM_CUSTOMIZATIONS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_DISABLE_COPILOT_CODING_AGENT_FOR_REPO_IN_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_ENABLE_COPILOT_CODING_AGENT_FOR_REPO_IN_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_GET_COPILOT_CLOUD_AGENT_CONFIGURATION",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_GET_COPILOT_CODING_AGENT_PERMS_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_GET_COPILOT_ORGANIZATION_DETAILS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_GET_COPILOT_SEAT_DETAILS_FOR_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_GET_COPILOT_TEAM_CUSTOMIZATIONS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_GET_ORGANIZATION_CODE_REVIEW_POLICY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_GET_ORGANIZATION_CODE_REVIEW_RUNNER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_GET_ORGANIZATION_CODE_REVIEW_SETTINGS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_GET_REPOSITORY_CODE_REVIEW_SETTINGS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_LIST_COPILOT_CODING_AGENT_SEL_REPOS_FOR_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_LIST_COPILOT_SEATS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_ORGANIZATION_ONE_DAY_USAGE_METRICS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_ORGANIZATION_REPOS_ONE_DAY_REPORT",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_ORGANIZATION_USAGE_METRICS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_ORGANIZATION_USERS_ONE_DAY_USAGE_METRICS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_ORGANIZATION_USERS_USAGE_METRICS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_ORGANIZATION_USER_TEAMS_ONE_DAY_REPORT",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_SET_COPILOT_CODING_AGENT_PERMS_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_SET_COPILOT_CODING_AGENT_SEL_REPOS_FOR_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_SET_COPILOT_CONTENT_EXCLUSION_FOR_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_SET_COPILOT_TEAM_CUSTOMIZATIONS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_SET_ORGANIZATION_CODE_REVIEW_POLICY",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_SET_ORGANIZATION_CODE_REVIEW_RUNNER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_SPACES_ADD_COLLABORATOR_FOR_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_SPACES_ADD_COLLABORATOR_FOR_USER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_SPACES_CREATE_FOR_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_SPACES_CREATE_FOR_USER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_SPACES_CREATE_RESOURCE_FOR_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_SPACES_CREATE_RESOURCE_FOR_USER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_SPACES_DELETE_FOR_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_SPACES_DELETE_FOR_USER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_SPACES_DELETE_RESOURCE_FOR_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_SPACES_DELETE_RESOURCE_FOR_USER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_SPACES_GET_FOR_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_SPACES_GET_FOR_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_SPACES_GET_RESOURCE_FOR_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_SPACES_GET_RESOURCE_FOR_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_SPACES_LIST_COLLABORATORS_FOR_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_SPACES_LIST_COLLABORATORS_FOR_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_SPACES_LIST_FOR_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_SPACES_LIST_FOR_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_SPACES_LIST_RESOURCES_FOR_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_SPACES_LIST_RESOURCES_FOR_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_SPACES_REMOVE_COLLABORATOR_FOR_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_SPACES_REMOVE_COLLABORATOR_FOR_USER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_SPACES_UPDATE_COLLABORATOR_FOR_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_SPACES_UPDATE_COLLABORATOR_FOR_USER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_SPACES_UPDATE_FOR_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_SPACES_UPDATE_FOR_USER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_SPACES_UPDATE_RESOURCE_FOR_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_SPACES_UPDATE_RESOURCE_FOR_USER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_UPDATE_ORGANIZATION_CODE_REVIEW_SETTINGS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_COPILOT_UPDATE_REPOSITORY_CODE_REVIEW_SETTINGS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_AN_AUTOLINK_REFERENCE_FOR_A_REPOSITORY",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_AN_ENVIRONMENT_VARIABLE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_AN_ISSUE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_AN_ISSUE_COMMENT",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_AN_ORGANIZATION_PROJECT",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_AN_ORGANIZATION_REPOSITORY",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_AN_ORGANIZATION_VARIABLE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_AN_ORGANIZATION_WEBHOOK",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_A_BLOB",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_A_CHECK_RUN",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_A_CHECK_SUITE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_A_CODESPACE_FOR_THE_AUTHENTICATED_USER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_A_CODESPACE_FROM_A_PULL_REQUEST",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_A_CODESPACE_IN_A_REPOSITORY",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_A_COMMIT",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_A_COMMIT_COMMENT",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_A_COMMIT_STATUS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_A_CUSTOM_ORGANIZATION_ROLE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_A_DEPLOYMENT",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_A_DEPLOYMENT_BRANCH_POLICY",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_A_DEPLOYMENT_STATUS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_A_DEPLOY_KEY",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_A_DISCUSSION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_A_DISCUSSION_COMMENT",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_A_FORK",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_A_GIST",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_A_GIST_COMMENT",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_A_GITHUB_APP_FROM_A_MANIFEST",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_A_GITHUB_PAGES_DEPLOYMENT",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_A_GITHUB_PAGES_SITE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_A_LABEL",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_A_MILESTONE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_A_PROJECT_CARD",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_A_PULL_REQUEST",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_A_REFERENCE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_A_REGISTRATION_TOKEN_FOR_AN_ORGANIZATION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_A_REGISTRATION_TOKEN_FOR_A_REPOSITORY",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_A_RELEASE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_A_REMOVE_TOKEN_FOR_AN_ORGANIZATION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_A_REMOVE_TOKEN_FOR_A_REPOSITORY",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_A_REPLY_FOR_A_REVIEW_COMMENT",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_A_REPOSITORY_DISPATCH_EVENT",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_A_REPOSITORY_FOR_THE_AUTHENTICATED_USER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_A_REPOSITORY_FROM_AN_UNPUBLISHED_CODESPACE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_A_REPOSITORY_PROJECT",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_A_REPOSITORY_RULESET",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_A_REPOSITORY_USING_A_TEMPLATE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_A_REPOSITORY_VARIABLE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_A_REPOSITORY_WEBHOOK",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_A_REVIEW_COMMENT_FOR_A_PULL_REQUEST",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_A_REVIEW_FOR_A_PULL_REQUEST",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_A_SCOPED_ACCESS_TOKEN",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_A_SNAPSHOT_OF_DEPENDENCIES_FOR_A_REPOSITORY",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_A_TAG_OBJECT",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_A_TEAM",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_A_TEMPORARY_PRIVATE_FORK",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_A_TREE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_A_USER_PROJECT",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_A_WORKFLOW_DISPATCH_EVENT",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_BRANCH",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_COMMIT_SIGNATURE_PROTECTION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_DEPLOYMENT_PROTECTION_RULE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_DRAFT_ITEM_FOR_USER_PROJECT",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_INFERENCE_CHAT_COMPLETIONS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_INFERENCE_EMBEDDINGS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_ISSUE_TYPE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_JIT_RUNNER_CONFIG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_OR_UPDATE_AN_ENVIRONMENT",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_OR_UPDATE_AN_ENVIRONMENT_SECRET",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_OR_UPDATE_AN_ORGANIZATION_SECRET",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_OR_UPDATE_A_REPOSITORY_SECRET",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_OR_UPDATE_A_SECRET_FOR_THE_AUTHENTICATED_USER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_OR_UPDATE_CUSTOM_PROPERTIES_FOR_AN_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_OR_UPDATE_CUSTOM_PROPERTY_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_OR_UPDATE_FILE_CONTENTS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_OR_UPDATE_GITHUB_PAGES_SITE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_OR_UPDATE_REPO_SECRET_WITH_ENCRYPTED_VALUE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_REACTION_FOR_AN_ISSUE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_REACTION_FOR_AN_ISSUE_COMMENT",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_REACTION_FOR_A_COMMIT_COMMENT",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_REACTION_FOR_A_PULL_REQUEST_REVIEW_COMMENT",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_REACTION_FOR_A_RELEASE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_REACTION_FOR_A_TEAM_DISCUSSION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_REACTION_FOR_A_TEAM_DISCUSSION_COMMENT",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_REPOSITORY",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_SPONSORSHIP",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_SPONSORS_TIER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_UPDATE_ORG_SECRET_WITH_LIB_SODIUM",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_USER_LIST",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_CREATE_VIEW_FOR_USER_PROJECT",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DECLINE_A_REPOSITORY_INVITATION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_ACCESS_RESTRICTIONS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_ADMIN_BRANCH_PROTECTION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_APP_AUTHORIZATION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_APP_TOKEN",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_ARTIFACT",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_AUTOLINK_REFERENCE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_A_FILE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_A_PACKAGE_VERSION_FOR_THE_AUTHENTICATED_USER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_A_REFERENCE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_A_RELEASE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_A_RELEASE_ASSET",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_A_RELEASE_REACTION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_A_REPOSITORY",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_A_REPOSITORY_INVITATION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_A_REPOSITORY_RULESET",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_A_REPOSITORY_SECRET",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_A_REPOSITORY_SUBSCRIPTION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_A_REPOSITORY_VARIABLE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_A_REPOSITORY_WEBHOOK",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_A_REVIEW_COMMENT_FOR_A_PULL_REQUEST",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_A_SECRET_FOR_THE_AUTHENTICATED_USER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_A_SELF_HOSTED_RUNNER_FROM_AN_ORGANIZATION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_A_SELF_HOSTED_RUNNER_FROM_A_REPOSITORY",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_A_TEAM",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_A_THREAD_SUBSCRIPTION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_A_WORKFLOW_RUN",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_BRANCH_PROTECTION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_CODESPACE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_CODE_SCANNING_ANALYSIS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_COMMIT_COMMENT",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_COMMIT_COMMENT_REACTION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_COMMIT_SIGNATURE_PROTECTION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_CUSTOM_ORGANIZATION_ROLE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_DEPENDEBOT_SECRET_BY_NAME",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_DEPLOYMENT",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_DEPLOYMENT_BRANCH_POLICY",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_DEPLOY_KEY",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_DISCUSSION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_DISCUSSION_COMMENT",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_EMAIL_ADDRESS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_ENVIRONMENT",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_ENVIRONMENT_SECRET",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_ENVIRONMENT_VARIABLE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_GIST",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_GIST_COMMENT",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_GITHUB_ACTIONS_CACHE_BY_ID",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_GITHUB_PAGES_SITE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_ISSUE_COMMENT",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_ISSUE_COMMENT_REACTION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_ISSUE_REACTION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_LABEL",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_MILESTONE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_ORGANIZATION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_ORGANIZATION_SECRET",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_ORGANIZATION_VARIABLE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_ORGANIZATION_WEBHOOK",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_ORG_CODESPACE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_ORG_PACKAGE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_PACKAGE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_PACKAGE_VERSION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_PACKAGE_VERSION_FOR_AN_ORGANIZATION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_PACKAGE_VERSION_FOR_A_USER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_PENDING_REVIEW",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_PROJECT",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_PROJECT_COLUMN",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_PROJECT_ITEM_FOR_USER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_PULL_REQUEST_COMMENT_REACTION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_PULL_REQUEST_REVIEW_PROTECTION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_REPO_CODESPACE_SECRET_BY_NAME",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_SOCIAL_ACCOUNTS_FOR_THE_AUTHENTICATED_USER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_TEAM_DISCUSSION_COMMENT_REACTION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_TEAM_DISCUSSION_REACTION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_USER_LIST",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_USER_PACKAGE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DELETE_WORKFLOW_RUN_LOGS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DEPENDABOT_GET_ALERT",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DEPENDABOT_GET_REPOSITORY_RUNNER_SETTINGS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DEPENDABOT_LIST_ALERTS_FOR_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DEPENDABOT_LIST_ALERTS_FOR_REPO",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DEPENDABOT_REPOSITORY_ACCESS_FOR_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DEPENDABOT_SET_REPOSITORY_ACCESS_DEFAULT_LEVEL",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DEPENDABOT_SET_REPOSITORY_RUNNER_SETTINGS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DEPENDABOT_UPDATE_ALERT",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DEPENDABOT_UPDATE_REPOSITORY_ACCESS_FOR_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DEPENDENCY_GRAPH_FETCH_SBOM_REPORT",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DEPENDENCY_GRAPH_GENERATE_SBOM_REPORT",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DISABLE_A_CUSTOM_PROTECTION_RULE_FOR_AN_ENVIRONMENT",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DISABLE_A_WORKFLOW",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DISABLE_PRIVATE_VULN_REPORTING_FOR_REPO",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DISABLE_REPOSITORY_ACTIONS_IN_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DISMISS_A_REVIEW_FOR_A_PULL_REQUEST",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DOWNLOAD_AN_ARTIFACT",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DOWNLOAD_A_REPOSITORY_ARCHIVE_TAR",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DOWNLOAD_A_REPOSITORY_ARCHIVE_ZIP",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DOWNLOAD_JOB_LOGS_FOR_A_WORKFLOW_RUN",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DOWNLOAD_WORKFLOW_RUN_ATTEMPT_LOGS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_DOWNLOAD_WORKFLOW_RUN_LOGS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ENABLE_A_WORKFLOW",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ENABLE_GITHUB_ACTIONS_IN_SELECTED_REPOSITORIES",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ENABLE_PRIVATE_VULN_REPORTING_FOR_REPO",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ENABLE_REPO_FOR_GITHUB_ACTIONS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ENCRYPT_AND_UPDATE_DEV_SECRET",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ENCRYPT_ORG_DEV_ENV_SECRET",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_EXPORT_A_CODESPACE_FOR_THE_AUTHENTICATED_USER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_EXPORT_SBOM_FOR_REPO",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_EXT_PROPS_FOR_REPOS_REGISTER_ORG_APP_INSTALLATION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_EXT_PROPS_FOR_REPOS_UPSERT_VALUES_FOR_ORG_PROPERTY",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_FIND_PULL_REQUESTS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_FIND_REPOSITORIES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_FOLLOW_ORGANIZATION_GRAPHQL",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_FOLLOW_USER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_FOLLOW_USER_GRAPHQL",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_FORCE_CANCEL_WORKFLOW_RUN",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_FORK_GIST",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GENERATE_RELEASE_NOTES",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_ACCESS_RESTRICTIONS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_ADMIN_BRANCH_PROTECTION",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_ALL_API_VERSIONS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_ALL_CONTRIBUTOR_COMMIT_ACTIVITY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_ALL_DEPLOYMENT_PROTECTION_RULES_FOR_ENV",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_AN_APP",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_AN_ARTIFACT",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_AN_ASSIGNMENT",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_AN_AUTOLINK_REFERENCE_OF_A_REPOSITORY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_AN_ENVIRONMENT",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_AN_ENVIRONMENT_PUBLIC_KEY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_AN_ENVIRONMENT_SECRET",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_AN_ENVIRONMENT_VARIABLE",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_AN_ISSUE",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_AN_ISSUE_COMMENT",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_AN_ISSUE_EVENT",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_AN_ORGANIZATION",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_AN_ORGANIZATION_PUBLIC_KEY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_AN_ORGANIZATION_ROLE",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_AN_ORGANIZATION_SECRET",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_AN_ORGANIZATION_VARIABLE",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_AN_ORGANIZATION_WEBHOOK",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_ASSIGNMENT_GRADES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_AUTHENTICATED_USER_ORGANIZATION_MEMBERSHIP",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_A_BLOB",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_A_BRANCH",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_A_COMMIT",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_A_MILESTONE",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_A_PACKAGE_FOR_AN_ORGANIZATION",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_A_PACKAGE_FOR_A_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_A_PACKAGE_FOR_THE_AUTHENTICATED_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_A_PACKAGE_VERSION_FOR_AN_ORGANIZATION",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_A_PACKAGE_VERSION_FOR_A_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_A_PACKAGE_VERSION_FOR_THE_AUTHENTICATED_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_A_PROJECT",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_A_PROJECT_CARD",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_A_PULL_REQUEST",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_A_REFERENCE",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_A_RELEASE",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_A_RELEASE_ASSET",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_A_RELEASE_BY_TAG_NAME",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_A_REPOSITORY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_A_REPOSITORY_PUBLIC_KEY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_A_REPOSITORY_README",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_A_REPOSITORY_README_FOR_A_DIRECTORY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_A_REPOSITORY_RULESET",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_A_REPOSITORY_RULE_SUITE",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_A_REPOSITORY_SECRET",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_A_REPOSITORY_SUBSCRIPTION",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_A_REPOSITORY_VARIABLE",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_A_REPOSITORY_WEBHOOK",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_A_REVIEW_COMMENT_FOR_A_PULL_REQUEST",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_A_REVIEW_FOR_A_PULL_REQUEST",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_A_SECRET_FOR_THE_AUTHENTICATED_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_A_SELF_HOSTED_RUNNER_FOR_AN_ORGANIZATION",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_A_SELF_HOSTED_RUNNER_FOR_A_REPOSITORY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_A_TAG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_A_TEAM_BY_NAME",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_A_THREAD",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_A_THREAD_SUBSCRIPTION_FOR_THE_AUTHENTICATED_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_A_TREE",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_A_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_A_WEBHOOK_CONFIGURATION_FOR_AN_ORGANIZATION",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_A_WEBHOOK_CONFIGURATION_FOR_A_REPOSITORY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_A_WEBHOOK_DELIVERY_FOR_AN_ORGANIZATION_WEBHOOK",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_A_WORKFLOW",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_A_WORKFLOW_RUN",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_A_WORKFLOW_RUN_ATTEMPT",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_BILLING_USAGE_REPORT_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_BRANCH_PROTECTION",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_CATALOG_MODELS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_CHECK_RUN",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_CHECK_SUITE",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_CLASSROOM",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_CODEQL_DATABASE",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_CODESPACE",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_CODE_OF_CONDUCT",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_CODE_OF_CONDUCT_GRAPH_QL",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_CODE_SCANNING_ALERT",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_CODE_SCANNING_ANALYSIS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_CODE_SCANNING_DEFAULT_SETUP",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_COMMIT_COMMENT",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_COMMIT_OBJECT",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_COMMIT_SIGNATURE_PROTECTION",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_COMMIT_STATUSES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_COMMUNITY_PROFILE_METRICS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_CONTEXTUAL_INFORMATION_FOR_A_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_CUSTOM_DEPLOYMENT_PROTECTION_RULE",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_DEFAULT_ATTRIBUTES_FOR_A_CODESPACE",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_DEFAULT_WORKFLOW_PERMISSIONS_FOR_AN_ORGANIZATION",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_DEFAULT_WORKFLOW_PERMISSIONS_FOR_A_REPOSITORY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_DEPENDABOT_ALERT",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_DEPENDENCY_DIFF",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_DEPLOYMENT",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_DEPLOYMENT_BRANCH_POLICY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_DEPLOYMENT_STATUS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_DEPLOY_KEY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_DETAILS_ABOUT_A_CODESPACE_EXPORT",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_DISCUSSION",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_DISCUSSION_COMMENT",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_EMOJIS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_ENTERPRISE_MEMBER_INVITATION",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_FEEDS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_GIST",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_GIST_COMMENT",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_GIST_REVISION",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_GITHUB_ACTIONS_CACHE_USAGE_FOR_AN_ORGANIZATION",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_GITHUB_ACTIONS_CACHE_USAGE_FOR_A_REPOSITORY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_GITHUB_ACTIONS_PERMISSIONS_FOR_AN_ORGANIZATION",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_GITHUB_ACTIONS_PERMISSIONS_FOR_A_REPOSITORY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_GITHUB_BILLING_PREMIUM_REQUEST_USAGE_REPORT_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_GITHUB_BILLING_USAGE_SUMMARY_FOR_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_GITHUB_META_INFORMATION",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_GITHUB_PAGES_BUILD",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_GITIGNORE_TEMPLATE",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_GLOBAL_SECURITY_ADVISORY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_GRAPHQL_NODE",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_GRAPHQL_RATE_LIMIT",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_HOSTED_RUNNERS_GITHUB_OWNED_IMAGES_FOR_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_INFORMATION_ABOUT_A_SARIF_UPLOAD",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_INTERACTION_RESTRICTIONS_FOR_AN_ORGANIZATION",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_INTERACTION_RESTRICTIONS_FOR_A_REPOSITORY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_INTERACTION_RESTRICTIONS_FOR_PUBLIC_REPOS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_ISSUE_COMMENTS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_LABEL",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_LATEST_PAGES_BUILD",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_LICENSE",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_LICENSE_GRAPH_QL",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_OCTOCAT",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_OIDC_SUBJECT_CLAIM_TEMPLATE",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_ORGANIZATION_AUDIT_LOG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_ORGANIZATION_CUSTOM_PROPERTY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_ORGANIZATION_MEMBERSHIP_FOR_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_ORGANIZATION_PROJECT_ITEM",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_ORGANIZATION_PUBLIC_KEY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_ORGANIZATION_PUBLIC_KEY_FOR_DEPENDABOT",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_ORGANIZATION_TEAMS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_ORG_ALLOWED_ACTIONS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_ORG_DEV_ENVIRONMENT_SECRET_SAFELY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_ORG_OIDC_SUBJECT_CLAIM_TEMPLATE",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_PAGES_DNS_HEALTH_CHECK",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_PAGES_SITE",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_PAGE_VIEWS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_PARENT_ISSUE",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_PENDING_DEPLOYMENTS_FOR_A_WORKFLOW_RUN",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_PROJECT_PERMISSION_FOR_A_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_PUBLIC_KEY_FOR_SECRET_ENCRYPTION",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_PUBLIC_KEY_FOR_THE_AUTHENTICATED_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_PULL_REQUESTS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_PULL_REQUEST_REVIEW_PROTECTION",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_RATE_LIMIT_STATUS_FOR_THE_AUTHENTICATED_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_RAW_REPOSITORY_CONTENT",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_REPOSITORY_CLONES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_REPOSITORY_CONTENT",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_REPOSITORY_DISCUSSION_THREAD",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_REPOSITORY_GRAPH_QL",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_REPOSITORY_OWNER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_REPOSITORY_PERMISSIONS_FOR_A_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_REPOSITORY_PUBLIC_KEY_FOR_ENCRYPTION",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_REPOSITORY_SECRET_SECURELY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_REPOSITORY_SECURITY_ADVISORY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_REPOSITORY_STAR_HISTORY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_REPOSITORY_WEBHOOK_DELIVERY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_REPOS_ATTESTATIONS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_REPO_ALLOWED_ACTIONS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_REPO_DEV_ENV_SECRET",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_RULES_FOR_A_BRANCH",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_SINGLE_ORG_SECRET_WITHOUT_DECRYPTION",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_STATUS_CHECKS_PROTECTION",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_TEAMS_WITH_ACCESS_TO_THE_PROTECTED_BRANCH",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_TEAM_MEMBERS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_TEAM_MEMBERSHIP_FOR_A_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_THE_AUTHENTICATED_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_THE_COMBINED_STATUS_FOR_A_SPECIFIC_REFERENCE",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_THE_HOURLY_COMMIT_COUNT_FOR_EACH_DAY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_THE_LAST_YEAR_OF_COMMIT_ACTIVITY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_THE_LATEST_RELEASE",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_THE_LICENSE_FOR_A_REPOSITORY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_THE_REVIEW_HISTORY_FOR_A_WORKFLOW_RUN",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_THE_STATUS_OF_A_GITHUB_PAGES_DEPLOYMENT",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_THE_WEEKLY_COMMIT_ACTIVITY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_THE_WEEKLY_COMMIT_COUNT",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_THE_ZEN_OF_GITHUB",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_TOP_REFERRAL_PATHS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_TOP_REFERRAL_SOURCES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_USERS_ATTESTATIONS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_USERS_PROJECTS_V2",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_USERS_WITH_ACCESS_TO_THE_PROTECTED_BRANCH",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_USER_BY_ID",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_USER_PROJECT_ITEM",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_VIEWER_GRAPHQL",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_WORKFLOW_EXTERNAL_ACCESS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_WORKFLOW_RUN_JOB",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_WORKFLOW_RUN_USAGE",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_GET_WORKFLOW_USAGE",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_HOSTED_COMPUTE_CREATE_NETWORK_CONFIGURATION_FOR_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_HOSTED_COMPUTE_DELETE_NETWORK_CONFIGURATION_FROM_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_HOSTED_COMPUTE_GET_NETWORK_CONFIGURATION_FOR_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_HOSTED_COMPUTE_GET_NETWORK_SETTINGS_FOR_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_HOSTED_COMPUTE_LIST_NETWORK_CONFIGURATIONS_FOR_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_HOSTED_COMPUTE_UPDATE_NETWORK_CONFIGURATION_FOR_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_INTERACTIONS_GET_PULL_REQUEST_BYPASS_LIST_FOR_REPO",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_INTERACTIONS_GET_PULL_REQUEST_CREATION_CAP_FOR_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_INTERACTIONS_GET_PULL_REQUEST_CREATION_CAP_FOR_REPO",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_INTERACTIONS_REMOVE_PULL_REQUEST_BYPASS_LIST_FOR_REPO",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_INTERACTIONS_SET_PULL_REQUEST_BYPASS_LIST_FOR_REPO",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_INTERACTIONS_UPDATE_PULL_REQUEST_CREATION_CAP_FOR_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ISSUES_ADD_ISSUE_FIELD_VALUES",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ISSUES_ADD_RELATES_TO",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ISSUES_ADD_SUB_ISSUE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ISSUES_APPROVE_SUGGESTION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ISSUES_CREATE_ISSUE_ARTIFACT",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ISSUES_DELETE_ISSUE_ARTIFACT",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ISSUES_DELETE_ISSUE_FIELD_VALUE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ISSUES_DISMISS_SUGGESTION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ISSUES_GET_ISSUE_ARTIFACT",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ISSUES_GET_PARENT",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ISSUES_LIST",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ISSUES_LIST_FOR_AUTHENTICATED_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ISSUES_LIST_ISSUE_ARTIFACTS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ISSUES_LIST_ISSUE_FIELD_VALUES_FOR_ISSUE",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ISSUES_LIST_RELATES_TO",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ISSUES_LIST_SUB_ISSUES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ISSUES_LIST_SUGGESTIONS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ISSUES_PIN_COMMENT",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ISSUES_REMOVE_DEPENDENCY_BLOCKED_BY",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ISSUES_REMOVE_RELATES_TO",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ISSUES_REMOVE_SUB_ISSUE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ISSUES_REPRIORITIZE_SUB_ISSUE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ISSUES_SET_ISSUE_FIELD_VALUES",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ISSUES_UNPIN_COMMENT",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ISSUES_UPDATE_ISSUE_ARTIFACT",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_IS_REPOSITORY_STARRED_BY_THE_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_ACCEPTED_ASSIGNMENTS_FOR_AN_ASSIGNMENT",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_ACCESSIBLE_REPOSITORIES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_APPS_WITH_ACCESS_TO_THE_PROTECTED_BRANCH",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_APP_INSTALLATIONS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_ARTIFACTS_FOR_A_REPOSITORY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_ASSIGNEES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_ASSIGNMENTS_FOR_A_CLASSROOM",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_ATTESTATION_REPOSITORIES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_AUTHENTICATED_USER_SSH_KEYS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_AVAILABLE_MACHINE_TYPES_FOR_A_REPOSITORY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_BRANCHES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_BRANCHES_FOR_HEAD_COMMIT",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_CHECK_RUNS_FOR_A_REF",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_CHECK_RUNS_IN_A_CHECK_SUITE",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_CHECK_RUN_ANNOTATIONS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_CHECK_SUITES_FOR_A_GIT_REFERENCE",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_CHILD_TEAMS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_CLASSROOMS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_CODEOWNERS_ERRORS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_CODEQL_DATABASES_FOR_A_REPOSITORY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_CODESPACES_FOR_A_USER_IN_ORGANIZATION",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_CODESPACES_FOR_THE_AUTHENTICATED_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_CODESPACES_FOR_THE_ORGANIZATION",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_CODES_OF_CONDUCT",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_CODES_OF_CONDUCT_GRAPHQL",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_CODE_SCANNING_ALERTS_FOR_AN_ORGANIZATION",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_CODE_SCANNING_ALERTS_FOR_A_REPOSITORY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_CODE_SCANNING_ANALYSES_FOR_A_REPOSITORY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_COMMENTS_FOR_A_PULL_REQUEST_REVIEW",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_COMMENT_CHANGES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_COMMITS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_COMMITS_ON_A_PULL_REQUEST",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_COMMIT_COMMENTS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_COMMIT_COMMENTS_FOR_A_REPOSITORY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_COMMONLY_USED_LICENSES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_CUSTOM_PROPERTIES_FOR_AN_ORGANIZATION",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_CUSTOM_PROPERTY_VALUES_FOR_A_REPOSITORY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_CUSTOM_PROPERTY_VALUES_FOR_ORG_REPOS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_DELIVERIES_FOR_AN_ORGANIZATION_WEBHOOK",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_DELIVERIES_FOR_A_REPOSITORY_WEBHOOK",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_DEPLOYMENTS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_DEPLOYMENT_BRANCH_POLICIES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_DEPLOYMENT_STATUSES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_DEPLOY_KEYS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_EMAIL_ADDRESSES_FOR_THE_AUTHENTICATED_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_ENVIRONMENTS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_ENVIRONMENT_CUSTOM_DEPLOYMENT_RULES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_ENVIRONMENT_SECRETS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_ENVIRONMENT_VARIABLES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_EVENTS_FOR_THE_AUTHENTICATED_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_EVENTS_FOR_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_EVENTS_RECEIVED_BY_THE_AUTHENTICATED_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_FOLLOWERS_OF_A_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_FOLLOWERS_OF_THE_AUTHENTICATED_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_FOLLOWING_FOR_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_FORKS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_GISTS_FOR_A_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_GISTS_FOR_THE_AUTHENTICATED_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_GIST_COMMENTS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_GIST_COMMITS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_GIST_FORKS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_GITHUB_ACTIONS_CACHES_FOR_A_REPOSITORY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_GITHUB_PAGES_BUILDS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_GITIGNORE_TEMPLATES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_GLOBAL_SECURITY_ADVISORIES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_GPG_KEYS_FOR_A_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_INSTALLATION_REQUESTS_FOR_THE_AUTHENTICATED_APP",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_INSTANCES_OF_A_CODE_SCANNING_ALERT",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_ISSUES_ASSIGNED_TO_THE_AUTHENTICATED_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_ISSUE_COMMENTS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_ISSUE_COMMENTS_FOR_A_REPOSITORY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_ISSUE_DEPENDENCIES_BLOCKED_BY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_ISSUE_DEPENDENCIES_BLOCKING",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_ISSUE_EVENTS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_ISSUE_EVENTS_FOR_A_REPOSITORY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_ISSUE_TYPES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_JOBS_FOR_A_WORKFLOW_RUN",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_JOBS_FOR_A_WORKFLOW_RUN_ATTEMPT",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_LABELS_FOR_AN_ISSUE",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_LABELS_FOR_A_REPOSITORY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_LABELS_FOR_A_SELF_HOSTED_RUNNER_FOR_A_REPOSITORY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_LABELS_FOR_ISSUES_IN_A_MILESTONE",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_LABELS_FOR_SELF_HOSTED_RUNNER_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_LICENSES_GRAPH_QL",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_MACHINE_TYPES_FOR_A_CODESPACE",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_MATCHING_REFERENCES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_MILESTONES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_NOTIFICATIONS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_ORGANIZATIONS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_ORGANIZATIONS_FOR_A_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_ORGANIZATIONS_FOR_THE_AUTHENTICATED_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_ORGANIZATIONS_FOR_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_ORGANIZATION_APP_INSTALLATIONS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_ORGANIZATION_CODESPACES_SECRETS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_ORGANIZATION_EVENTS_FOR_THE_AUTHENTICATED_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_ORGANIZATION_MEMBERS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_ORGANIZATION_MEMBERSHIPS_FOR_THE_AUTHENTICATED_U",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_ORGANIZATION_PROJECTS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_ORGANIZATION_REPOSITORIES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_ORGANIZATION_ROLES_FOR_AN_ORGANIZATION",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_ORGANIZATION_SECRETS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_ORGANIZATION_VARIABLES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_ORGANIZATION_WEBHOOKS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_ORG_FINE_GRAINED_PERMISSIONS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_ORG_ISSUES_FOR_THE_AUTHENTICATED_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_ORG_PACKAGE_VERSIONS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_ORG_PROJECT_VIEW_ITEMS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_ORG_REPOS_WITH_GITHUB_ACTIONS_ENABLED",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_ORG_RESOURCES_WITH_PERSONAL_TOKENS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_ORG_RESOURCE_ACCESS_TOKENS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_ORG_SECRETS_WITHOUT_VALUES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_OUTSIDE_COLLABORATORS_FOR_AN_ORGANIZATION",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_OWNED_PACKAGE_VERSIONS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_PACKAGES_FOR_AN_ORGANIZATION",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_PACKAGES_FOR_A_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_PACKAGES_FOR_THE_AUTHENTICATED_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_PACKAGE_VERSIONS_FOR_A_PACKAGE_OWNED_BY_A_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_PENDING_TEAM_INVITATIONS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_PROJECT_COLLABORATORS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_PROJECT_COLUMNS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_PROJECT_FIELDS_FOR_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_PROJECT_ITEMS_FOR_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_PROJECT_VIEW_ITEMS_FOR_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_PUBLIC_EMAILS_FOR_AUTH_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_PUBLIC_EVENTS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_PUBLIC_EVENTS_FOR_A_NETWORK_OF_REPOSITORIES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_PUBLIC_EVENTS_FOR_A_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_PUBLIC_EVENTS_RECEIVED_BY_A_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_PUBLIC_GISTS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_PUBLIC_KEYS_FOR_A_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_PUBLIC_ORGANIZATION_EVENTS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_PUBLIC_ORGANIZATION_MEMBERS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_PUBLIC_REPOSITORIES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_PULL_REQUESTS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_PULL_REQUESTS_ASSOCIATED_WITH_A_COMMIT",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_PULL_REQUESTS_FILES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_REACTIONS_FOR_AN_ISSUE",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_REACTIONS_FOR_AN_ISSUE_COMMENT",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_REACTIONS_FOR_A_COMMIT_COMMENT",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_REACTIONS_FOR_A_PULL_REQUEST_REVIEW_COMMENT",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_REACTIONS_FOR_A_RELEASE",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_REACTIONS_FOR_A_TEAM_DISCUSSION",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_REACTIONS_FOR_A_TEAM_DISCUSSION_COMMENT",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_RELEASES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_RELEASE_ASSETS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_REPOSITORIES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_REPOSITORIES_ACCESSIBLE_TO_THE_APP_INSTALLATION",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_REPOSITORIES_FOR_A_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_REPOSITORIES_FOR_THE_AUTHENTICATED_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_REPOSITORIES_STARRED_BY_A_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_REPOSITORIES_STARRED_BY_THE_AUTHENTICATED_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_REPOSITORIES_WATCHED_BY_A_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_REPOSITORIES_WATCHED_BY_THE_AUTHENTICATED_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_REPOSITORIES_WITH_GITHUB_ACTIONS_CACHE_USAGE",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_REPOSITORY_ACTIVITIES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_REPOSITORY_AUTOLINKS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_REPOSITORY_COLLABORATORS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_REPOSITORY_CONTRIBUTORS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_REPOSITORY_DEPENDABOT_ALERTS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_REPOSITORY_EVENTS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_REPOSITORY_INVITATIONS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_REPOSITORY_ISSUES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_REPOSITORY_LANGUAGES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_REPOSITORY_ORGANIZATION_SECRETS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_REPOSITORY_ORGANIZATION_VARIABLES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_REPOSITORY_PROJECTS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_REPOSITORY_RULESETS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_REPOSITORY_RULE_SUITES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_REPOSITORY_SECRETS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_REPOSITORY_SECRETS_WITHOUT_DECRYPTING",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_REPOSITORY_SECURITY_ADVISORIES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_REPOSITORY_TAGS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_REPOSITORY_TEAMS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_REPOSITORY_TOPICS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_REPOSITORY_VARIABLES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_REPOSITORY_WEBHOOKS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_REPOSITORY_WORKFLOWS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_REPO_ACCESS_BY_TOKEN",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_REPO_ACCESS_TO_SELFHOSTED_RUNNER_GROUP_IN_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_REPO_CODESPACES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_REPO_DEV_CONTAINER_CONFIGS_FOR_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_REPO_INVITATIONS_FOR_AUTH_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_REPO_NOTIFICATIONS_FOR_AUTH_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_REPO_SECRETS_WITHOUT_VALUES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_REQUESTED_REVIEWERS_FOR_A_PULL_REQUEST",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_REVIEWS_FOR_A_PULL_REQUEST",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_REVIEW_COMMENTS_IN_A_REPOSITORY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_REVIEW_COMMENTS_ON_A_PULL_REQUEST",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_RUNNER_APPLICATIONS_FOR_AN_ORGANIZATION",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_RUNNER_APPLICATIONS_FOR_A_REPOSITORY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_SECRETS_FOR_THE_AUTHENTICATED_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_SECRET_SCANNING_ALERTS_FOR_A_REPOSITORY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_SECURITY_ADVISORIES_GRAPHQL",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_SECURITY_VULNERABILITIES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_SELECTED_REPOSITORIES_FOR_AN_ORGANIZATION_SECRET",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_SELECTED_REPOSITORIES_FOR_A_USER_SECRET",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_SELECTED_REPOSITORIES_FOR_SECRET_ACCESS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_SELECTED_REPOS_ORG_VARIABLE",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_SELF_HOSTED_RUNNERS_FOR_AN_ORGANIZATION",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_SELF_HOSTED_RUNNERS_FOR_A_REPOSITORY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_SOCIAL_ACCOUNTS_FOR_A_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_SOCIAL_ACCOUNTS_FOR_THE_AUTHENTICATED_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_SPONSORABLES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_SSH_SIGNING_KEYS_FOR_A_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_STARGAZERS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_STARRED_GISTS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_STARRED_REPOSITORIES_FOR_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_STATUS_CHECK_CONTEXTS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_SUBSCRIPTIONS_FOR_THE_AUTHENTICATED_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_SUBSCRIPTIONS_FOR_THE_AUTHENTICATED_USER_STUBBED",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_SUB_ISSUES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_TEAMS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_TEAMS_FOR_THE_AUTHENTICATED_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_TEAMS_THAT_ARE_ASSIGNED_TO_AN_ORGANIZATION_ROLE",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_TEAM_MEMBERS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_TEAM_PROJECTS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_TEAM_REPOSITORIES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_THE_PEOPLE_A_USER_FOLLOWS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_THE_PEOPLE_THE_AUTHENTICATED_USER_FOLLOWS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_TIMELINE_EVENTS_FOR_AN_ISSUE",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_TOKEN_ACCESS_REPOSITORIES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_USERS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_USERS_BLOCKED_BY_AN_ORGANIZATION",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_USERS_BLOCKED_BY_THE_AUTHENTICATED_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_USERS_THAT_ARE_ASSIGNED_TO_AN_ORGANIZATION_ROLE",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_USER_PROJECTS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_WATCHERS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_WORKFLOW_RUNS_FOR_A_REPOSITORY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_WORKFLOW_RUNS_FOR_A_WORKFLOW",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LIST_WORKFLOW_RUN_ARTIFACTS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LOCK_AN_ISSUE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LOOKUP_ENTERPRISE_ADMINISTRATOR_INVITATION",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LOOKUP_GITHUB_RESOURCE",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LOOKUP_NODES_BY_IDS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LOOKUP_ORGANIZATION_GRAPH_QL",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_LOOKUP_TOPIC_BY_NAME",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_MANAGE_ACCESS_CONTROL_FOR_ORGANIZATION_CODESPACES",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_MANAGE_CUSTOM_PROPERTIES_FOR_ORG_REPOS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_MANAGE_ISSUE_BLOCKING_DEPENDENCY",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_MANAGE_SECRETS_IN_SELECTED_REPOSITORIES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_MARK_A_THREAD_AS_DONE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_MARK_A_THREAD_AS_READ",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_MARK_NOTIFICATIONS_AS_READ",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_MARK_PULL_REQUEST_READY_FOR_REVIEW",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_MARK_REPOSITORY_NOTIFICATIONS_AS_READ",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_MERGE_A_BRANCH",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_MERGE_A_PULL_REQUEST",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_MIGRATIONS_DELETE_ARCHIVE_FOR_AUTHENTICATED_USER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_MIGRATIONS_DELETE_ARCHIVE_FOR_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_MIGRATIONS_DOWNLOAD_ARCHIVE_FOR_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_MIGRATIONS_GET_ARCHIVE_FOR_AUTHENTICATED_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_MIGRATIONS_GET_STATUS_FOR_AUTHENTICATED_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_MIGRATIONS_GET_STATUS_FOR_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_MIGRATIONS_LIST_FOR_AUTHENTICATED_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_MIGRATIONS_LIST_FOR_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_MIGRATIONS_LIST_REPOS_FOR_AUTHENTICATED_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_MIGRATIONS_LIST_REPOS_FOR_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_MIGRATIONS_START_FOR_AUTHENTICATED_USER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_MIGRATIONS_START_FOR_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_OIDC_CREATE_OIDC_CUSTOM_PROPERTY_INCLUSION_FOR_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_OIDC_DELETE_OIDC_CUSTOM_PROPERTY_INCLUSION_FOR_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_OIDC_LIST_OIDC_CUSTOM_PROPERTY_INCLUSIONS_FOR_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ORGS_CANCEL_INVITATION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ORGS_CHECK_MEMBERSHIP_FOR_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ORGS_CREATE_ARTIFACT_DEPLOYMENT_RECORD",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ORGS_CREATE_ARTIFACT_STORAGE_RECORD",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ORGS_CREATE_CLUSTER_DEPLOYMENT_RECORDS_JOB",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ORGS_CREATE_INVITATION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ORGS_CREATE_ISSUE_FIELD",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ORGS_DELETE_ATTESTATIONS_BULK",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ORGS_DELETE_ATTESTATIONS_BY_ID",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ORGS_DELETE_ATTESTATIONS_BY_SUBJECT_DIGEST",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ORGS_DELETE_ISSUE_FIELD",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ORGS_DELETE_ISSUE_TYPE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ORGS_DISABLE_SEL_REPO_IMMUTABLE_RELEASES_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ORGS_ENABLE_SEL_REPO_IMMUTABLE_RELEASES_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ORGS_EXT_PROPS_FOR_REPOS_DELETE_ORG_VALUES",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ORGS_EXT_PROPS_FOR_REPOS_GET_ORG_APP_INSTALLATIONS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ORGS_EXT_PROPS_FOR_REPOS_GET_ORG_DEFINITIONS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ORGS_EXT_PROPS_FOR_REPOS_UPSERT_ORG_VALUES",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ORGS_GET_CLUSTER_DEPLOYMENT_RECORDS_JOB",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ORGS_GET_IMMUTABLE_RELEASES_SETTINGS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ORGS_GET_IMMUTABLE_RELEASES_SETTINGS_REPOSITORIES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ORGS_GET_MEMBERSHIP_FOR_AUTHENTICATED_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ORGS_GET_MEMBERSHIP_FOR_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ORGS_GET_ORG_RULESET_HISTORY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ORGS_GET_ORG_RULESET_VERSION",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ORGS_LIST_APP_INSTALLATIONS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ORGS_LIST_ARTIFACT_DEPLOYMENT_RECORDS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ORGS_LIST_ARTIFACT_STORAGE_RECORDS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ORGS_LIST_ATTESTATIONS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ORGS_LIST_ATTESTATIONS_BULK",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ORGS_LIST_FAILED_INVITATIONS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ORGS_LIST_INVITATION_TEAMS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ORGS_LIST_ISSUE_FIELDS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ORGS_LIST_PENDING_INVITATIONS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ORGS_REMOVE_MEMBERSHIP_FOR_USER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ORGS_SET_CLUSTER_DEPLOYMENT_RECORDS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ORGS_SET_IMMUTABLE_RELEASES_SETTINGS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ORGS_SET_IMMUTABLE_RELEASES_SETTINGS_REPOSITORIES",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ORGS_SET_MEMBERSHIP_FOR_USER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ORGS_SET_PUBLIC_MEMBERSHIP_FOR_AUTHENTICATED_USER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ORGS_UPDATE_ISSUE_FIELD",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_ORGS_UPDATE_MEMBERSHIP_FOR_AUTHENTICATED_USER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_PING_AN_ORGANIZATION_WEBHOOK",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_PING_A_REPOSITORY_WEBHOOK",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_PKGS_LIST_DOCKER_MIGRATION_CONFLICT_PKGS_FOR_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_PKGS_LIST_DOCKER_MIGRATION_CONFLICT_PKGS_FOR_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_PRIVATELY_REPORT_A_SECURITY_VULNERABILITY",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_PRIVATE_REGISTRIES_GET_ORG_PRIVATE_REGISTRY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_PRIVATE_REGISTRIES_GET_ORG_PUBLIC_KEY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_PRIVATE_REGISTRIES_LIST_ORG_PRIVATE_REGISTRIES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_PROJECTS_ADD_FIELD_FOR_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_PROJECTS_ADD_ITEM_FOR_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_PROJECTS_CREATE_DRAFT_ITEM_FOR_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_PROJECTS_CREATE_VIEW_FOR_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_PROJECTS_DELETE_ITEM_FOR_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_PROJECTS_DELETE_ITEM_FOR_USER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_PROJECTS_GET_FIELD_FOR_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_PROJECTS_GET_FIELD_FOR_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_PROJECTS_GET_FOR_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_PROJECTS_LIST_FIELDS_FOR_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_PROJECTS_LIST_FOR_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_PROJECTS_LIST_ITEMS_FOR_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_PROJECTS_UPDATE_ITEM_FOR_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_PROJECTS_UPDATE_ITEM_FOR_USER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_PUBLISH_SPONSORS_TIER_GRAPH_QL",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_PULLS_GET_MERGE_ASYNC_RESULT",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_PULLS_MERGE_ASYNC",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_PULLS_REQUEST_COPILOT_CODE_REVIEW",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_PULLS_REREQUEST_REVIEWERS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_PULL_REQUEST_STACKS_ADD",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_PULL_REQUEST_STACKS_CREATE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_PULL_REQUEST_STACKS_GET",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_PULL_REQUEST_STACKS_LIST",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_PULL_REQUEST_STACKS_UNSTACK",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REDELIVER_A_DELIVERY_FOR_AN_ORGANIZATION_WEBHOOK",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REDELIVER_A_DELIVERY_FOR_A_REPOSITORY_WEBHOOK",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REMOVE_ALL_LABELS_FROM_AN_ISSUE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REMOVE_ALL_ORGANIZATION_ROLES_FOR_A_TEAM",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REMOVE_ALL_ORGANIZATION_ROLES_FOR_A_USER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REMOVE_AN_ORGANIZATION_MEMBER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REMOVE_AN_ORGANIZATION_ROLE_FROM_A_TEAM",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REMOVE_AN_ORGANIZATION_ROLE_FROM_A_USER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REMOVE_APP_ACCESS_RESTRICTIONS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REMOVE_ASSIGNEES_FROM_AN_ISSUE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REMOVE_A_CUSTOM_PROPERTY_FOR_AN_ORGANIZATION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REMOVE_A_LABEL_FROM_AN_ISSUE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REMOVE_A_PROJECT_FROM_A_TEAM",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REMOVE_A_REPOSITORY_COLLABORATOR",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REMOVE_A_REPOSITORY_FROM_AN_APP_INSTALLATION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REMOVE_A_REPOSITORY_FROM_A_TEAM",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REMOVE_A_SELECTED_REPOSITORY_FROM_A_USER_SECRET",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REMOVE_CUSTOM_LABELS_FROM_SELF_HOSTED_REPO_RUNNER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REMOVE_CUSTOM_LABEL_FROM_REPO_RUNNER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REMOVE_CUSTOM_LABEL_FROM_SELF_HOSTED_RUNNER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REMOVE_INTERACTION_RESTRICTIONS_FOR_AN_ORGANIZATION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REMOVE_INTERACTION_RESTRICTIONS_FOR_A_REPOSITORY",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REMOVE_ORG_DEV_ENV_SECRET_BY_NAME",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REMOVE_ORG_SECRET_BY_NAME",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REMOVE_OUTSIDE_COLLABORATOR_FROM_AN_ORGANIZATION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REMOVE_PUBLIC_ORG_MEMBERSHIP",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REMOVE_PUBLIC_REPO_INTERACTION_RESTRICTIONS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REMOVE_REPO_ACCESS_TO_SELFHOSTED_RUNNER_GROUP_IN_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REMOVE_REPO_FROM_ORG_DEV_ENV_SECRET",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REMOVE_REPO_FROM_ORG_SECRET_WITH_SELECTED_VISIBILITY",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REMOVE_REQUESTED_REVIEWERS_FROM_A_PULL_REQUEST",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REMOVE_REVIEW_REQUEST",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REMOVE_SELECTED_REPO_FROM_ORG_SECRET",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REMOVE_SELECTED_REPO_FROM_ORG_VARIABLE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REMOVE_STATUS_CHECK_CONTEXTS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REMOVE_STATUS_CHECK_PROTECTION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REMOVE_TEAM_ACCESS_RESTRICTIONS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REMOVE_TEAM_MEMBERSHIP",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REMOVE_TEAM_MEMBERSHIP_FOR_A_USER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REMOVE_USERS_CODESPACES_ACCESS_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REMOVE_USER_ACCESS_RESTRICTIONS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_RENAME_A_BRANCH",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_RENDER_A_MARKDOWN_DOCUMENT",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_RENDER_MARKDOWN_RAW",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REOPEN_ISSUE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REOPEN_PULL_REQUEST",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REPLACE_ALL_REPOSITORY_TOPICS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REPLACE_ORG_SECRET_VISIBILITY_TO_SELECTED",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REPLACE_REPO_ACCESS_ON_ORG_DEV_ENV_SECRET_SET",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REPOS_CHECK_AUTOMATED_SECURITY_FIXES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REPOS_CHECK_IMMUTABLE_RELEASES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REPOS_CHECK_VULNERABILITY_ALERTS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REPOS_CREATE_ATTESTATION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REPOS_CREATE_ORG_RULESET",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REPOS_DELETE_ORG_RULESET",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REPOS_DISABLE_AUTOMATED_SECURITY_FIXES",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REPOS_DISABLE_IMMUTABLE_RELEASES",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REPOS_DISABLE_VULNERABILITY_ALERTS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REPOS_ENABLE_AUTOMATED_SECURITY_FIXES",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REPOS_ENABLE_IMMUTABLE_RELEASES",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REPOS_ENABLE_VULNERABILITY_ALERTS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REPOS_GET_HASH_ALGORITHM",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REPOS_GET_ORG_RULESET",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REPOS_GET_ORG_RULESETS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REPOS_GET_ORG_RULE_SUITE",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REPOS_GET_ORG_RULE_SUITES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REPOS_GET_REPO_RULESET_HISTORY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REPOS_GET_REPO_RULESET_VERSION",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REPOS_LIST_ISSUE_TYPES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REPOS_LIST_PLANNING_STATUSES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REPOS_UPDATE_ORG_RULESET",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REPOS_UPLOAD_RELEASE_ASSET",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REQUEST_A_GITHUB_PAGES_BUILD",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REQUEST_REVIEWERS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REQUEST_REVIEWERS_FOR_A_PULL_REQUEST",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REREQUEST_A_CHECK_RUN",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REREQUEST_A_CHECK_SUITE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_RESET_A_TOKEN",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_RESTORE_A_PACKAGE_FOR_AN_ORGANIZATION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_RESTORE_A_PACKAGE_FOR_A_USER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_RESTORE_A_PACKAGE_FOR_THE_AUTHENTICATED_USER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_RESTORE_A_PACKAGE_VERSION_FOR_THE_AUTHENTICATED_USER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_RESTORE_PACKAGE_VERSION_FOR_AN_ORGANIZATION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_RESTORE_PACKAGE_VERSION_FOR_A_USER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_RETIRE_SPONSORS_TIER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REVIEW_ACCESS_WITH_PERSONAL_TOKEN",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REVIEW_DEPLOYMENT_PROTECTION_RULES",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REVIEW_PENDING_DEPLOYMENTS_FOR_A_WORKFLOW_RUN",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REVIEW_RESOURCE_REQUESTS_WITH_FINE_GRAINED_TOKENS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_REVOKE_AN_INSTALLATION_ACCESS_TOKEN",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_RE_RUN_A_JOB_FROM_A_WORKFLOW_RUN",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_RE_RUN_A_WORKFLOW",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_RE_RUN_FAILED_JOBS_FROM_A_WORKFLOW_RUN",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_RUN_GRAPH_QL_QUERY",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_RUN_GRAPH_QL_RELAY_QUERY",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SEARCH_CODE",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SEARCH_CODE_ALL_PAGES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SEARCH_COMMITS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SEARCH_COMMITS_BY_AUTHOR",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SEARCH_GITHUB_GRAPHQL",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SEARCH_ISSUES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SEARCH_ISSUES_AND_PULL_REQUESTS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SEARCH_LABELS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SEARCH_REPOSITORIES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SEARCH_TOPICS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SEARCH_USERS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SECRET_SCANNING_BULK_CREATE_ORG_CUSTOM_PATTERNS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SECRET_SCANNING_BULK_CREATE_REPO_CUSTOM_PATTERNS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SECRET_SCANNING_BULK_DELETE_ORG_CUSTOM_PATTERNS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SECRET_SCANNING_BULK_DELETE_REPO_CUSTOM_PATTERNS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SECRET_SCANNING_CREATE_PUSH_PROTECTION_BYPASS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SECRET_SCANNING_GET_ALERT",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SECRET_SCANNING_GET_SCAN_HISTORY",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SECRET_SCANNING_LIST_ALERTS_FOR_ORG",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SECRET_SCANNING_LIST_LOCATIONS_FOR_ALERT",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SECRET_SCANNING_LIST_ORG_CUSTOM_PATTERNS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SECRET_SCANNING_LIST_ORG_PATTERN_CONFIGS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SECRET_SCANNING_LIST_REPO_CUSTOM_PATTERNS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SECRET_SCANNING_UPDATE_ALERT",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SECRET_SCANNING_UPDATE_ORG_CUSTOM_PATTERN",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SECRET_SCANNING_UPDATE_ORG_PATTERN_CONFIGS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SECRET_SCANNING_UPDATE_REPO_CUSTOM_PATTERN",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SECURITY_ADVISORIES_CREATE_REPOSITORY_ADVISORY",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SECURITY_ADVISORIES_GET_REPOSITORY_ADVISORY_COMMENT",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SECURITY_ADVISORIES_LIST_ORG_REPOSITORY_ADVISORIES",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SECURITY_ADVISORIES_LIST_REPOSITORY_ADVISORY_COMMENTS",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SEC_ADVISORIES_CREATE_REPO_ADVISORY_COMMENT",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SEC_ADVISORIES_CREATE_REPO_ADVISORY_CVE_REQUEST",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SEC_ADVISORIES_UPDATE_REPO_ADVISORY_COMMENT",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SET_ADMIN_BRANCH_PROTECTION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SET_APP_ACCESS_RESTRICTIONS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SET_A_REPOSITORY_SUBSCRIPTION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SET_A_THREAD_SUBSCRIPTION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SET_DEFAULT_WORKFLOW_PERMISSIONS_FOR_AN_ORGANIZATION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SET_DEFAULT_WORKFLOW_PERMISSIONS_FOR_A_REPOSITORY",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SET_EMAIL_VISIBILITY",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SET_GITHUB_ACTIONS_PERMISSIONS_FOR_AN_ORGANIZATION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SET_GITHUB_ACTIONS_PERMISSIONS_FOR_A_REPOSITORY",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SET_INTERACTION_RESTRICTIONS_FOR_AN_ORGANIZATION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SET_INTERACTION_RESTRICTIONS_FOR_A_REPOSITORY",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SET_INTERACTION_RESTRICTIONS_FOR_YOUR_PUBLIC_REPOS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SET_LABELS_FOR_AN_ISSUE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SET_OIDC_SUBJECT_CLAIM_TEMPLATE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SET_ORG_ALLOWED_ACTIONS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SET_ORG_RUNNER_LABELS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SET_REPO_ACCESS_TO_SELFHOSTED_RUNNER_GROUP_IN_ORG",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SET_REPO_ALLOWED_ACTIONS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SET_REPO_RUNNER_LABELS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SET_SELECTED_REPOSITORIES_FOR_AN_ORGANIZATION_SECRET",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SET_SELECTED_REPOSITORIES_FOR_A_USER_SECRET",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SET_SELECTED_REPOS_FOR_ORG_VARIABLE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SET_STATUS_CHECK_CONTEXTS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SET_TEAM_ACCESS_RESTRICTIONS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SET_USER_ACCESS_RESTRICTIONS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SET_USER_INTERACTION_LIMIT_GRAPH_QL",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SET_WORKFLOW_EXTERNAL_ACCESS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_START_A_CODESPACE_FOR_THE_AUTHENTICATED_USER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_STAR_A_GIST",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_STAR_A_REPOSITORY_FOR_THE_AUTHENTICATED_USER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_STOP_A_CODESPACE_FOR_AN_ORGANIZATION_USER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_STOP_A_CODESPACE_FOR_THE_AUTHENTICATED_USER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SUBMIT_A_REVIEW_FOR_A_PULL_REQUEST",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_SYNC_FORK_BRANCH_WITH_UPSTREAM",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_TEST_REPOSITORY_WEBHOOK",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_TRANSFER_A_REPOSITORY",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UNBLOCK_A_USER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UNBLOCK_USER_FROM_ORGANIZATION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UNFOLLOW_A_USER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UNFOLLOW_ORGANIZATION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UNFOLLOW_USER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UNLOCK_AN_ISSUE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UNLOCK_ORGANIZATION_REPOSITORY",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UNLOCK_USER_REPOSITORY",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UNSTAR_A_GIST",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UNSTAR_REPOSITORY",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UPDATE_AN_ENVIRONMENT_VARIABLE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UPDATE_AN_ISSUE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UPDATE_AN_ISSUE_COMMENT",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UPDATE_AN_ORGANIZATION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UPDATE_AN_ORGANIZATION_VARIABLE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UPDATE_AN_ORGANIZATION_WEBHOOK",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UPDATE_A_CHECK_RUN",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UPDATE_A_CODE_SCANNING_ALERT",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UPDATE_A_COMMIT_COMMENT",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UPDATE_A_CUSTOM_ORGANIZATION_ROLE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UPDATE_A_DEPLOYMENT_BRANCH_POLICY",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UPDATE_A_DISCUSSION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UPDATE_A_DISCUSSION_COMMENT",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UPDATE_A_GIST",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UPDATE_A_GIST_COMMENT",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UPDATE_A_LABEL",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UPDATE_A_MILESTONE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UPDATE_A_PROJECT",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UPDATE_A_PULL_REQUEST",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UPDATE_A_PULL_REQUEST_BRANCH",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UPDATE_A_REFERENCE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UPDATE_A_RELEASE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UPDATE_A_RELEASE_ASSET",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UPDATE_A_REPOSITORY",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UPDATE_A_REPOSITORY_INVITATION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UPDATE_A_REPOSITORY_RULESET",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UPDATE_A_REPOSITORY_VARIABLE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UPDATE_A_REPOSITORY_WEBHOOK",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UPDATE_A_TEAM",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UPDATE_BRANCH_PROTECTION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UPDATE_CODESPACE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UPDATE_CODE_SCANNING_DEFAULT_SETUP",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UPDATE_ISSUE_TYPE",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UPDATE_ORGANIZATION_WEBHOOK_CONFIGURATION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UPDATE_PULL_REQUEST_CREATION_CAP_FOR_REPO",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UPDATE_PULL_REQUEST_REVIEW",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UPDATE_PULL_REQUEST_REVIEW_COMMENT",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UPDATE_PULL_REQUEST_REVIEW_PROTECTION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UPDATE_REPOSITORY_PREFERENCES_FOR_CHECK_SUITES",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UPDATE_REPOSITORY_WEBHOOK_CONFIGURATION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UPDATE_RESOURCE_ACCESS_WITH_TOKENS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UPDATE_STATUS_CHECK_PROTECTION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UPDATE_SUBSCRIPTION",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UPDATE_THE_AUTHENTICATED_USER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UPDATE_TOKEN_ORG_ACCESS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UPDATE_USER_LIST",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UPDATE_USER_LISTS_FOR_ITEM",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UPDATE_USER_PROJECT_ITEM",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UPDATE_USER_STATUS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UPLOAD_RELEASE_ASSET",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UPLOAD_SARIF_ANALYSIS",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_UPSERT_REPO_CUSTOM_PROPERTY_VALUES",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_USERS_CREATE_ISSUE_FIELD_FOR_AUTHENTICATED_USER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_USERS_CREATE_ISSUE_TYPE_FOR_AUTHENTICATED_USER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_USERS_DELETE_ATTESTATIONS_BULK",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_USERS_DELETE_ATTESTATIONS_BY_ID",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_USERS_DELETE_ATTESTATIONS_BY_SUBJECT_DIGEST",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_USERS_DELETE_ISSUE_FIELD_FOR_AUTHENTICATED_USER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_USERS_DELETE_ISSUE_TYPE_FOR_AUTHENTICATED_USER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_USERS_GET_GPG_KEY_FOR_AUTHENTICATED_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_USERS_GET_PUBLIC_SSH_KEY_FOR_AUTHENTICATED_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_USERS_GET_SSH_SIGNING_KEY_FOR_AUTHENTICATED_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_USERS_LIST_ATTESTATIONS_BULK",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_USERS_LIST_GPG_KEYS_FOR_AUTHENTICATED_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_USERS_LIST_ISSUE_FIELDS_FOR_AUTHENTICATED_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_USERS_LIST_ISSUE_TYPES_FOR_AUTHENTICATED_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_USERS_LIST_SSH_SIGNING_KEYS_FOR_AUTHENTICATED_USER",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_USERS_UPDATE_ISSUE_FIELD_FOR_AUTHENTICATED_USER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_USERS_UPDATE_ISSUE_TYPE_FOR_AUTHENTICATED_USER",
+      "reads": false
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_VALIDATE_CREDENTIAL",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_VERIFY_DEV_CONTAINER_PERMISSIONS_ACCEPTED",
+      "reads": true
+    },
+    {
+      "app": "GITHUB",
+      "action": "GITHUB_WHO_AM_I",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_ADD_CALL_PARTICIPANTS",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_ADD_CHANNEL_BOOKMARK",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_ADD_EMOJI",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_ADD_EMOJI_ALIAS",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_ADD_ENTERPRISE_USER_TO_WORKSPACE",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_ADD_REACTION_TO_AN_ITEM",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_ADD_REMOTE_FILE",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_ADD_STAR",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_ADMIN_CONVERSATIONS_SEARCH",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_API_TEST",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_ARCHIVE_CONVERSATION",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_ASSISTANT_SEARCH_CONTEXT",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_ASSISTANT_SEARCH_INFO",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_CLOSE_DM",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_COMPLETE_EXTERNAL_FILE_UPLOAD",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_CONVERT_CHANNEL_TO_PRIVATE",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_CREATE_A_REMINDER",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_CREATE_CANVAS",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_CREATE_CHANNEL",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_CREATE_CHANNEL_BASED_CONVERSATION",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_CREATE_CHANNEL_CANVAS",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_CREATE_ENTERPRISE_TEAM",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_CREATE_SLACK_LIST",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_CREATE_SLACK_LIST_ITEM",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_CREATE_USER_GROUP",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_CUSTOMIZE_URL_UNFURL",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_DELETES_A_MESSAGE_FROM_A_CHAT",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_DELETE_CANVAS",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_DELETE_CHANNEL",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_DELETE_FILE",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_DELETE_FILE_COMMENT",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_DELETE_MULTIPLE_SLACK_LIST_ITEMS",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_DELETE_REMINDER",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_DELETE_SCHEDULED_MESSAGE",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_DELETE_SLACK_LIST_ACCESS",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_DELETE_SLACK_LIST_ITEM",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_DELETE_USER_PROFILE_PHOTO",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_DISABLE_USER_GROUP",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_DOWNLOAD_SLACK_FILE",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_EDIT_CANVAS",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_ENABLE_PUBLIC_SHARING_OF_A_FILE",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_ENABLE_USER_GROUP",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_END_CALL",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_END_DND",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_END_SNOOZE",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_FETCH_CONVERSATION_HISTORY",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_FETCH_ITEM_REACTIONS",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_FETCH_MESSAGE_THREAD_FROM_A_CONVERSATION",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_FETCH_TEAM_INFO",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_FIND_CHANNELS",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_FIND_USERS",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_FIND_USER_BY_EMAIL_ADDRESS",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_GET_AUDIT_ACTION_TYPES",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_GET_AUDIT_SCHEMAS",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_GET_BOT_USER",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_GET_CALL_INFO",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_GET_CANVAS_CONTENT",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_GET_CHANNEL_CONVERSATION_PREFERENCES",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_GET_REMINDER",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_GET_REMOTE_FILE",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_GET_SLACK_LIST_ITEM",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_GET_TEAM_PROFILE",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_GET_UNREAD_MESSAGES_FROM_USER",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_GET_USER_DND_STATUS",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_GET_USER_PRESENCE",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_GET_WORKSPACE_CONNECTIONS_FOR_CHANNEL",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_GET_WORKSPACE_SETTINGS",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_INVITE_USERS_TO_A_SLACK_CHANNEL",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_INVITE_USER_TO_CHANNEL",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_INVITE_USER_TO_WORKSPACE",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_JOIN_AN_EXISTING_CONVERSATION",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_LEAVE_CONVERSATION",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_LIST_ADMIN_APPS_APPROVED",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_LIST_ADMIN_APPS_REQUESTS",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_LIST_ADMIN_EMOJI",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_LIST_ALL_CHANNELS",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_LIST_ALL_USERS",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_LIST_APPROVED_WORKSPACE_INVITE_REQUESTS",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_LIST_AUTH_TEAMS",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_LIST_AVAILABLE_WORKSPACES",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_LIST_CHANNEL_BOOKMARKS",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_LIST_CONVERSATIONS",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_LIST_CUSTOM_EMOJIS",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_LIST_DENIED_WORKSPACE_INVITE_REQUESTS",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_LIST_ENTERPRISE_TEAMS",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_LIST_FILES_WITH_FILTERS_IN_SLACK",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_LIST_IDP_GROUPS_LINKED_TO_CHANNEL",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_LIST_PENDING_WORKSPACE_INVITE_REQUESTS",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_LIST_PINNED_ITEMS",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_LIST_REMINDERS",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_LIST_REMOTE_FILES",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_LIST_RESTRICTED_APPS",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_LIST_SCHEDULED_MESSAGES",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_LIST_SLACK_LIST_ITEMS",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_LIST_STARRED_ITEMS",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_LIST_UNREAD_CHANNEL_MESSAGES",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_LIST_USER_GROUPS",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_LIST_USER_GROUP_MEMBERS",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_LIST_USER_REACTIONS",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_LIST_WORKSPACE_ADMINS",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_LIST_WORKSPACE_OWNERS",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_LIST_WORKSPACE_USERS",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_LOOKUP_CANVAS_SECTIONS",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_OPEN_DM",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_PIN_ITEM",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_READ_AUDIT_LOGS",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_REMOVE_CALL_PARTICIPANTS",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_REMOVE_EMOJI",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_REMOVE_REACTION_FROM_ITEM",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_REMOVE_REMOTE_FILE",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_REMOVE_STAR",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_REMOVE_USER_FROM_CONVERSATION",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_REMOVE_USER_FROM_WORKSPACE",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_RENAME_CONVERSATION",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_RENAME_EMOJI",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_RESERVE_FILE_UPLOAD",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_RESET_USER_SESSIONS",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_RESTRICT_APP_INSTALLATION",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_RETRIEVE_A_USER_S_IDENTITY_DETAILS",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_RETRIEVE_CONVERSATION_INFORMATION",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_RETRIEVE_CONVERSATION_MEMBERS_LIST",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_RETRIEVE_CURRENT_USER_DND_STATUS",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_RETRIEVE_DETAILED_INFORMATION_ABOUT_A_FILE",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_RETRIEVE_DETAILED_USER_INFORMATION",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_RETRIEVE_MESSAGE_PERMALINK_URL",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_RETRIEVE_USER_PROFILE_INFORMATION",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_REVOKE_FILE_PUBLIC_SHARING",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_RTM_CONNECT",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_SCHEDULE_MESSAGE",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_SCIM_GET_CONFIG",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_SEARCH_ALL",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_SEARCH_FILES",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_SEARCH_MESSAGES",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_SEND_EPHEMERAL_MESSAGE",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_SEND_MESSAGE",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_SEND_ME_MESSAGE",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_SET_ADMIN_USER",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_SET_CANVAS_ACCESS",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_SET_CONVERSATION_PREFS",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_SET_CONVERSATION_PURPOSE",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_SET_DEFAULT_CHANNELS",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_SET_DND_DURATION",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_SET_PROFILE_PHOTO",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_SET_READ_CURSOR_IN_A_CONVERSATION",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_SET_SLACK_LIST_ACCESS",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_SET_THE_TOPIC_OF_A_CONVERSATION",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_SET_USER_PRESENCE",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_SET_USER_PROFILE",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_SET_WORKSPACES_FOR_CHANNEL",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_SET_WORKSPACE_DESCRIPTION",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_SET_WORKSPACE_ICON",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_SET_WORKSPACE_NAME",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_SET_WORKSPACE_OWNER",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_SHARE_REMOTE_FILE",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_START_CALL",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_TEST_AUTH",
+      "reads": true
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_UNARCHIVE_CHANNEL",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_UNPIN_ITEM",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_UPDATES_A_SLACK_MESSAGE",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_UPDATE_CALL_INFO",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_UPDATE_REMOTE_FILE",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_UPDATE_SLACK_LIST",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_UPDATE_SLACK_LIST_ITEM",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_UPDATE_USER_GROUP",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_UPDATE_USER_GROUP_MEMBERS",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_UPLOAD_OR_CREATE_A_FILE_IN_SLACK",
+      "reads": false
+    },
+    {
+      "app": "SLACK",
+      "action": "SLACK_WHO_AM_I",
+      "reads": true
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_ADD_LABEL_TO_EMAIL",
+      "reads": false
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_BATCH_DELETE_MESSAGES",
+      "reads": false
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_BATCH_MODIFY_MESSAGES",
+      "reads": false
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_CREATE_EMAIL_DRAFT",
+      "reads": false
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_CREATE_FILTER",
+      "reads": false
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_CREATE_LABEL",
+      "reads": false
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_DELETE_DRAFT",
+      "reads": false
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_DELETE_FILTER",
+      "reads": false
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_DELETE_LABEL",
+      "reads": false
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_DELETE_MESSAGE",
+      "reads": false
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_DELETE_THREAD",
+      "reads": false
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_FETCH_EMAILS",
+      "reads": true
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_FETCH_MESSAGE_BY_MESSAGE_ID",
+      "reads": true
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_FETCH_MESSAGE_BY_THREAD_ID",
+      "reads": true
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_FORWARD_MESSAGE",
+      "reads": false
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_GET_ATTACHMENT",
+      "reads": true
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_GET_AUTO_FORWARDING",
+      "reads": true
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_GET_CONTACTS",
+      "reads": true
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_GET_DRAFT",
+      "reads": true
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_GET_FILTER",
+      "reads": true
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_GET_LABEL",
+      "reads": true
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_GET_LANGUAGE_SETTINGS",
+      "reads": true
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_GET_PEOPLE",
+      "reads": true
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_GET_PROFILE",
+      "reads": true
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_GET_VACATION_SETTINGS",
+      "reads": true
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_IMPORT_MESSAGE",
+      "reads": false
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_INSERT_MESSAGE",
+      "reads": false
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_LIST_CSE_IDENTITIES",
+      "reads": true
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_LIST_CSE_KEYPAIRS",
+      "reads": true
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_LIST_DRAFTS",
+      "reads": true
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_LIST_FILTERS",
+      "reads": true
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_LIST_FORWARDING_ADDRESSES",
+      "reads": true
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_LIST_HISTORY",
+      "reads": true
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_LIST_LABELS",
+      "reads": true
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_LIST_SEND_AS",
+      "reads": true
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_LIST_SMIME_INFO",
+      "reads": true
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_LIST_THREADS",
+      "reads": true
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_MODIFY_THREAD_LABELS",
+      "reads": false
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_MOVE_THREAD_TO_TRASH",
+      "reads": false
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_MOVE_TO_TRASH",
+      "reads": false
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_PATCH_LABEL",
+      "reads": false
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_PATCH_SEND_AS",
+      "reads": false
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_REPLY_TO_THREAD",
+      "reads": false
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_SEARCH_PEOPLE",
+      "reads": true
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_SEND_DRAFT",
+      "reads": false
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_SEND_EMAIL",
+      "reads": false
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_SETTINGS_GET_IMAP",
+      "reads": true
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_SETTINGS_GET_POP",
+      "reads": true
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_SETTINGS_SEND_AS_GET",
+      "reads": true
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_STOP_WATCH",
+      "reads": false
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_UNTRASH_MESSAGE",
+      "reads": false
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_UNTRASH_THREAD",
+      "reads": false
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_UPDATE_CONTACT",
+      "reads": false
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_UPDATE_DRAFT",
+      "reads": false
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_UPDATE_IMAP_SETTINGS",
+      "reads": false
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_UPDATE_LABEL",
+      "reads": false
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_UPDATE_LANGUAGE_SETTINGS",
+      "reads": false
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_UPDATE_POP_SETTINGS",
+      "reads": false
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_UPDATE_SEND_AS",
+      "reads": false
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_UPDATE_VACATION_SETTINGS",
+      "reads": false
+    },
+    {
+      "app": "GMAIL",
+      "action": "GMAIL_WHO_AM_I",
+      "reads": true
+    }
+  ]
+}
