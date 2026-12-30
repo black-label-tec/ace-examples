@@ -55,9 +55,13 @@ Sign the **bytes you received**, not the JSON you parsed and printed again. `web
 
 [OpenAPI](https://tryacee.com/openapi.json) · [Developer page, SDKs and keys](https://tryacee.com/developers) · [Integrations](https://tryacee.com/integrations)
 
-## Related Black Label developer tools
+## Related Black Label products & developer docs
 
-For software engineering and authorized security research, see [Utah](https://aithatsee.com/) and its [API and MCP developer documentation](https://aithatsee.com/utah/developers). The separate [Utah examples repository](https://github.com/black-label-tec/utah-examples) contains runnable client examples.
+- **Utah** ([aithatsee.com](https://aithatsee.com/)): Direct-answer AI for software engineering and authorized security research — [API & MCP docs](https://aithatsee.com/docs), [Cybersecurity AI](https://aithatsee.com/cybersecurity-ai), [Pentesting AI](https://aithatsee.com/pentesting-ai), [Vulnerability Research AI](https://aithatsee.com/vulnerability-research-ai), [Utah examples](https://github.com/black-label-tec/utah-examples)
+- **Ace guides**: [AI on Your Screen](https://aionyourscreen.com/) · [AI for Your Mac](https://aiforyourmac.com/)
+- **Brandlit** ([brandlitup.com](https://brandlitup.com/)): Browser creative studio for websites, apps, and video
+- **Black Label Tech** ([blacklabeltec.com](https://blacklabeltec.com/)): [Developer hub](https://blacklabeltec.com/developers) · [Founder profile](https://blacklabeltec.com/michael-barber)
+- **Official channels**: [GitHub](https://github.com/black-label-tec) · [LinkedIn](https://www.linkedin.com/company/black-label-technologies/) · [YouTube](https://www.youtube.com/@blacklabeltec) · [Product Hunt](https://www.producthunt.com/@michaelbarbertech) · [Substack](https://michaelbarbertech.substack.com) · [DEV](https://dev.to/blacklabeltec) · [Medium](https://medium.com/@mtuburnsbarber)
 
 ## Tests
 
