@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.tryacee/ace",
+  "title": "Ace \u2014 every app you use",
+  "description": "Streamable HTTP MCP to connect apps and discover, watch, or run actions via Ace.",
+  "version": "1.0.0",
+  "websiteUrl": "https://tryacee.com/developers",
+  "repository": {
+    "url": "https://github.com/black-label-tec/ace-examples",
+    "source": "github",
+    "id": "1478408746"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://tryacee.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer ace_sk_ API key from tryacee.com/developers",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
