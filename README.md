@@ -47,6 +47,8 @@ Any MCP client reaches the same apps at `https://tryacee.com/mcp` (Streamable HT
 ./mcp/claude-code.sh
 ```
 
+[All Black Label MCP servers](https://github.com/black-label-tec/mcp-servers), including one that needs no key.
+
 ## Webhooks: the part that goes wrong
 
 Sign the **bytes you received**, not the JSON you parsed and printed again. `webhook.mjs` keeps the raw body, compares in constant time and answers before it does any work. The tests change the body by one space and the signature fails.
